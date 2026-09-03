@@ -1,0 +1,14 @@
+{
+  "name": "estateflow-crm",
+  "version": "1.0.0",
+  "description": "EstateFlow CRM - Real Estate Sales, Property & Customer Management Platform",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev:backend": "cd backend && node server.js",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "test": "node tests/run-tests.js"
+  }
+}
