@@ -1,0 +1,1 @@
+require('./crm.test.js').runAll();
