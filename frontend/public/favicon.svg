@@ -1,0 +1,51 @@
+<svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ef-tower-left" x1="10" y1="18" x2="22" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4f6bf5" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="ef-tower-center" x1="20" y1="6" x2="34" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="30%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#1d2d99" />
+    </linearGradient>
+    <linearGradient id="ef-tower-right" x1="32" y1="14" x2="42" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="ef-flow-gradient" x1="4" y1="36" x2="44" y2="10" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+    <linearGradient id="ef-glow" x1="24" y1="4" x2="24" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <circle cx="24" cy="24" r="22" fill="url(#ef-glow)" opacity="0.15" />
+
+  <!-- Left Tower -->
+  <path d="M10 21L19 16V41H10C9.44772 41 9 40.5523 9 40V22C9 21.4477 9.44772 21 10 21Z" fill="url(#ef-tower-left)" />
+  <line x1="12.5" y1="24" x2="12.5" y2="37" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.25" stroke-linecap="round" />
+  <line x1="15.5" y1="21.5" x2="15.5" y2="37" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.25" stroke-linecap="round" />
+
+  <!-- Center Skyscraper -->
+  <path d="M20 11.5L29 6V41H20C19.4477 41 19 40.5523 19 40V12.5C19 11.9477 19.4477 11.5 20 11.5Z" fill="url(#ef-tower-center)" />
+  <line x1="22.5" y1="16" x2="22.5" y2="37" stroke="#ffffff" stroke-width="1.4" stroke-opacity="0.35" stroke-linecap="round" />
+  <line x1="25.5" y1="13" x2="25.5" y2="37" stroke="#ffffff" stroke-width="1.4" stroke-opacity="0.35" stroke-linecap="round" />
+
+  <!-- Right Tower -->
+  <path d="M30 17L38 12.5C38.5523 12.1897 39 12.6374 39 13.25V40C39 40.5523 38.5523 41 38 41H30V17Z" fill="url(#ef-tower-right)" />
+  <line x1="33" y1="20" x2="33" y2="37" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.25" stroke-linecap="round" />
+  <line x1="36" y1="17.5" x2="36" y2="37" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.25" stroke-linecap="round" />
+
+  <!-- Foundation -->
+  <rect x="7" y="41" width="34" height="2.5" rx="1.25" fill="#3b82f6" fill-opacity="0.8" />
+
+  <!-- Flow Ribbon -->
+  <path d="M6 35.5C11 36 17 33.5 23 27C29 20.5 35 15.5 43 13.5" stroke="url(#ef-flow-gradient)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M37.5 13L43.5 13L42.5 19" stroke="#8b5cf6" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="43.5" cy="13" r="1.8" fill="#38bdf8" />
+</svg>
