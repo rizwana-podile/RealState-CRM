@@ -152,3 +152,9 @@ Execute the automated CRM test suite:
 # Run unit & integration test suite
 npm test
 ```
+
+---
+
+## 📚 API & Role Documentation
+
+See [docs/API.md](docs/API.md) for the complete REST endpoint reference across all 16 mounted route modules (`/api/auth`, `/api/leads`, `/api/customers`, `/api/properties`, `/api/deals`, `/api/payments`, `/api/reports`, `/api/dashboard`, and activities) and the 6 supported user roles (`ADMIN`, `MANAGER`, `AGENT`, `PROPERTY_MANAGER`, `FINANCE`, `MARKETING`).
