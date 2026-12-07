@@ -5,7 +5,13 @@ const User = require('../models/User');
 // @access  Public
 exports.register = async (req, res, next) => {
   try {
-    const { name, email, password, phone, role, location } = req.body;
+    const { name, email, password, phone, role: requestedRole, location } = req.body;
+    if (requestedRole && requestedRole !== 'AGENT') {
+      return res.status(403).json({
+        success: false,
+        message: 'Public registration is restricted to AGENT accounts.'
+      });
+    }
 
     const userExists = await User.findOne({ email });
     if (userExists) {
@@ -20,7 +26,7 @@ exports.register = async (req, res, next) => {
       email,
       password,
       phone: phone || '',
-      role: role || 'AGENT',
+      role: 'AGENT',
       location: location || 'Hyderabad',
     });
 
