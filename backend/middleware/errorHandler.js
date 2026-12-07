@@ -1,32 +1,35 @@
 const errorHandler = (err, req, res, next) => {
-  let error = { ...err };
-  error.message = err.message;
+  if (process.env.NODE_ENV !== 'test') {
+    console.error('Error Trace:', err.message);
+  }
 
-  console.error('Error Trace:', err);
+  if (err instanceof SyntaxError && err.status === 400 && 'body' in err) {
+    return res.status(400).json({ success: false, message: 'Invalid JSON payload in request body.' });
+  }
 
-  // Mongoose bad ObjectId
   if (err.name === 'CastError') {
-    const message = `Resource not found with id of ${err.value}`;
-    return res.status(404).json({ success: false, message });
+    return res.status(404).json({ success: false, message: `Resource not found with id of ${err.value}` });
   }
 
-  // Mongoose duplicate key
   if (err.code === 11000) {
-    const field = Object.keys(err.keyValue)[0];
-    const message = `Duplicate value entered for ${field}. Please use another value.`;
-    return res.status(400).json({ success: false, message });
+    const field = Object.keys(err.keyValue || err.keyPattern || {})[0] || 'field';
+    return res.status(409).json({
+      success: false,
+      message: `Duplicate value entered for ${field}. Please use another value.`,
+    });
   }
 
-  // Mongoose validation error
   if (err.name === 'ValidationError') {
-    const message = Object.values(err.errors).map((val) => val.message).join(', ');
+    const message = Object.values(err.errors || {}).map((val) => val.message).join(', ');
     return res.status(400).json({ success: false, message });
   }
 
-  res.status(error.statusCode || 500).json({
-    success: false,
-    message: error.message || 'Internal Server Error',
-  });
+  const statusCode = err.statusCode || err.status || 500;
+  const message = statusCode >= 500 && process.env.NODE_ENV === 'production'
+    ? 'Internal Server Error'
+    : (err.message || 'Internal Server Error');
+
+  return res.status(statusCode).json({ success: false, message });
 };
 
 module.exports = errorHandler;
