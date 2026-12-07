@@ -1,6 +1,7 @@
 const Property = require('../models/Property');
 const Deal = require('../models/Deal');
 const SiteVisit = require('../models/SiteVisit');
+const { escapeRegex, parsePagination } = require('../utils/queryHelpers');
 
 // @desc    Get all properties with filtering, search, sorting, pagination
 // @route   GET /api/properties
@@ -33,7 +34,10 @@ exports.getProperties = async (req, res, next) => {
     }
 
     if (city && city !== 'All') {
-      query.city = { $regex: city, $options: 'i' };
+      const safeCity = escapeRegex(city);
+      if (safeCity) {
+        query.city = { $regex: safeCity, $options: 'i' };
+      }
     }
 
     if (status && status !== 'All') {
@@ -41,22 +45,33 @@ exports.getProperties = async (req, res, next) => {
     }
 
     if (bedrooms && bedrooms !== 'All') {
-      query.bedrooms = Number(bedrooms);
+      const parsedBedrooms = Number(bedrooms);
+      if (Number.isFinite(parsedBedrooms) && parsedBedrooms >= 0) {
+        query.bedrooms = parsedBedrooms;
+      }
     }
 
     if (minPrice || maxPrice) {
-      query.price = {};
-      if (minPrice) query.price.$gte = Number(minPrice);
-      if (maxPrice) query.price.$lte = Number(maxPrice);
+      const parsedMin = minPrice !== undefined && minPrice !== '' ? Number(minPrice) : null;
+      const parsedMax = maxPrice !== undefined && maxPrice !== '' ? Number(maxPrice) : null;
+      const priceFilter = {};
+      if (parsedMin !== null && Number.isFinite(parsedMin)) priceFilter.$gte = parsedMin;
+      if (parsedMax !== null && Number.isFinite(parsedMax)) priceFilter.$lte = parsedMax;
+      if (Object.keys(priceFilter).length > 0) {
+        query.price = priceFilter;
+      }
     }
 
     if (search) {
-      query.$or = [
-        { propertyName: { $regex: search, $options: 'i' } },
-        { location: { $regex: search, $options: 'i' } },
-        { city: { $regex: search, $options: 'i' } },
-        { description: { $regex: search, $options: 'i' } },
-      ];
+      const safeSearch = escapeRegex(search);
+      if (safeSearch) {
+        query.$or = [
+          { propertyName: { $regex: safeSearch, $options: 'i' } },
+          { location: { $regex: safeSearch, $options: 'i' } },
+          { city: { $regex: safeSearch, $options: 'i' } },
+          { description: { $regex: safeSearch, $options: 'i' } },
+        ];
+      }
     }
 
     const sortOptions = {};
@@ -70,21 +85,21 @@ exports.getProperties = async (req, res, next) => {
       sortOptions.createdAt = -1;
     }
 
-    const skip = (Number(page) - 1) * Number(limit);
+    const { page: safePage, limit: safeLimit, skip } = parsePagination(page, limit);
     const total = await Property.countDocuments(query);
 
     const properties = await Property.find(query)
       .populate('assignedAgent', 'name email phone avatar')
       .sort(sortOptions)
       .skip(skip)
-      .limit(Number(limit));
+      .limit(safeLimit);
 
     res.status(200).json({
       success: true,
       count: properties.length,
       total,
-      totalPages: Math.ceil(total / Number(limit)),
-      currentPage: Number(page),
+      totalPages: Math.ceil(total / safeLimit),
+      currentPage: safePage,
       data: properties,
     });
   } catch (error) {
