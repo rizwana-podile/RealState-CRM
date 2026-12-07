@@ -7,7 +7,7 @@ router.get('/', getProperties);
 router.get('/:id', getPropertyById);
 router.post('/', protect, authorize('ADMIN', 'PROPERTY_MANAGER', 'MANAGER'), createProperty);
 router.put('/:id', protect, authorize('ADMIN', 'PROPERTY_MANAGER', 'MANAGER'), updateProperty);
-router.patch('/:id/status', protect, updateStatus);
+router.patch('/:id/status', protect, authorize('ADMIN', 'PROPERTY_MANAGER', 'MANAGER'), updateStatus);
 router.delete('/:id', protect, authorize('ADMIN', 'PROPERTY_MANAGER'), deleteProperty);
 
 module.exports = router;
