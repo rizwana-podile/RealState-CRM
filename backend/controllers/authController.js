@@ -156,7 +156,21 @@ exports.changePassword = async (req, res, next) => {
       });
     }
 
+    if (typeof newPassword !== 'string' || newPassword.length < 6) {
+      return res.status(400).json({
+        success: false,
+        message: 'New password must be at least 6 characters long.',
+      });
+    }
+
     const user = await User.findById(req.user.id).select('+password');
+    if (!user) {
+      return res.status(404).json({
+        success: false,
+        message: 'User not found.',
+      });
+    }
+
     const isMatch = await user.comparePassword(currentPassword);
     if (!isMatch) {
       return res.status(400).json({
@@ -183,18 +197,31 @@ exports.changePassword = async (req, res, next) => {
 exports.forgotPassword = async (req, res, next) => {
   try {
     const { email } = req.body;
-    const user = await User.findOne({ email });
-    if (!user) {
-      return res.status(404).json({
+    if (!email || typeof email !== 'string') {
+      return res.status(400).json({
         success: false,
-        message: 'No user registered with this email address.',
+        message: 'Please provide an email address.',
       });
     }
 
-    res.status(200).json({
+    const normalizedEmail = email.trim().toLowerCase();
+    const user = await User.findOne({ email: normalizedEmail });
+
+    // Return a uniform 200 response whether or not the account exists to prevent email enumeration
+    const responsePayload = {
       success: true,
-      message: 'Password reset link simulated. You may reset password directly.',
-    });
+      message: 'If an account exists for that email, a password reset token has been generated.',
+    };
+
+    if (user && user.status !== 'inactive') {
+      const resetToken = user.createPasswordResetToken();
+      await user.save({ validateBeforeSave: false });
+      if (process.env.NODE_ENV !== 'production') {
+        responsePayload.resetToken = resetToken;
+      }
+    }
+
+    res.status(200).json(responsePayload);
   } catch (error) {
     next(error);
   }
@@ -205,16 +232,37 @@ exports.forgotPassword = async (req, res, next) => {
 // @access  Public
 exports.resetPassword = async (req, res, next) => {
   try {
-    const { email, newPassword } = req.body;
-    const user = await User.findOne({ email });
-    if (!user) {
-      return res.status(404).json({
+    const { token, newPassword } = req.body;
+    if (!token || typeof token !== 'string') {
+      return res.status(400).json({
         success: false,
-        message: 'User not found.',
+        message: 'A valid password reset token is required.',
+      });
+    }
+
+    if (!newPassword || typeof newPassword !== 'string' || newPassword.length < 6) {
+      return res.status(400).json({
+        success: false,
+        message: 'New password must be at least 6 characters long.',
+      });
+    }
+
+    const hashedToken = User.hashResetToken(token.trim());
+    const user = await User.findOne({
+      resetPasswordToken: hashedToken,
+      resetPasswordExpires: { $gt: new Date() },
+    }).select('+resetPasswordToken +resetPasswordExpires');
+
+    if (!user) {
+      return res.status(400).json({
+        success: false,
+        message: 'Password reset token is invalid or has expired.',
       });
     }
 
     user.password = newPassword;
+    user.resetPasswordToken = undefined;
+    user.resetPasswordExpires = undefined;
     await user.save();
 
     res.status(200).json({
