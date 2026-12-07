@@ -5,6 +5,9 @@ const FollowUp = require('../models/FollowUp');
 const Payment = require('../models/Payment');
 const Communication = require('../models/Communication');
 const Document = require('../models/Document');
+const { escapeRegex, parsePagination, sanitizeSortField } = require('../utils/queryHelpers');
+
+const CUSTOMER_SORT_FIELDS = ['createdAt', 'updatedAt', 'name', 'budget', 'status'];
 
 // @desc    Get customers with filtering, search, pagination
 // @route   GET /api/customers
@@ -34,19 +37,23 @@ exports.getCustomers = async (req, res, next) => {
     }
 
     if (search) {
-      query.$or = [
-        { name: { $regex: search, $options: 'i' } },
-        { email: { $regex: search, $options: 'i' } },
-        { phone: { $regex: search, $options: 'i' } },
-        { address: { $regex: search, $options: 'i' } },
-        { occupation: { $regex: search, $options: 'i' } },
-      ];
+      const safeSearch = escapeRegex(search);
+      if (safeSearch) {
+        query.$or = [
+          { name: { $regex: safeSearch, $options: 'i' } },
+          { email: { $regex: safeSearch, $options: 'i' } },
+          { phone: { $regex: safeSearch, $options: 'i' } },
+          { address: { $regex: safeSearch, $options: 'i' } },
+          { occupation: { $regex: safeSearch, $options: 'i' } },
+        ];
+      }
     }
 
     const sortOptions = {};
-    sortOptions[sortBy] = sortOrder === 'asc' ? 1 : -1;
+    const safeSortBy = sanitizeSortField(sortBy, CUSTOMER_SORT_FIELDS, 'createdAt');
+    sortOptions[safeSortBy] = sortOrder === 'asc' ? 1 : -1;
 
-    const skip = (Number(page) - 1) * Number(limit);
+    const { page: safePage, limit: safeLimit, skip } = parsePagination(page, limit);
     const total = await Customer.countDocuments(query);
 
     const customers = await Customer.find(query)
@@ -54,14 +61,14 @@ exports.getCustomers = async (req, res, next) => {
       .populate('interestedProperties', 'propertyName propertyType price location')
       .sort(sortOptions)
       .skip(skip)
-      .limit(Number(limit));
+      .limit(safeLimit);
 
     res.status(200).json({
       success: true,
       count: customers.length,
       total,
-      totalPages: Math.ceil(total / Number(limit)),
-      currentPage: Number(page),
+      totalPages: Math.ceil(total / safeLimit),
+      currentPage: safePage,
       data: customers,
     });
   } catch (error) {
