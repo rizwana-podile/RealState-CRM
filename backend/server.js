@@ -5,7 +5,7 @@ const dotenv = require('dotenv');
 
 dotenv.config();
 
-const { connectDB } = require('./config/db');
+const { connectDB, disconnectDB } = require('./config/db');
 const errorHandler = require('./middleware/errorHandler');
 const seedData = require('./utils/seedData');
 const User = require('./models/User');
@@ -102,13 +102,28 @@ const startServer = async () => {
       console.log(`Database ready with ${userCount} existing users.`);
     }
 
-    app.listen(PORT, () => {
+    const server = app.listen(PORT, () => {
       console.log(`EstateFlow CRM Backend running in ${process.env.NODE_ENV || 'development'} mode on http://localhost:${PORT}`);
     });
+
+    const shutdown = async (signal) => {
+      console.log(`${signal} received. Closing EstateFlow server gracefully...`);
+      server.close(async () => {
+        if (typeof disconnectDB === 'function') await disconnectDB();
+        process.exit(0);
+      });
+    };
+    process.once('SIGINT', () => shutdown('SIGINT'));
+    process.once('SIGTERM', () => shutdown('SIGTERM'));
+    return server;
   } catch (error) {
     console.error('Fatal Server Initialization Error:', error);
     process.exit(1);
   }
 };
 
-startServer();
+if (require.main === module) {
+  startServer();
+}
+
+module.exports = { app, startServer };
