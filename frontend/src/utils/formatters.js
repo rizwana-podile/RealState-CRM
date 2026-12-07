@@ -1,37 +1,35 @@
 export const formatINR = (val) => {
-  if (val === undefined || val === null || isNaN(val)) return '₹0';
+  if (val === undefined || val === null || val === '' || typeof val === 'boolean') return '₹0';
   const num = Number(val);
-  if (num >= 10000000) {
-    return `₹${(num / 10000000).toFixed(2)} Cr`;
+  if (!Number.isFinite(num)) return '₹0';
+
+  const sign = num < 0 ? '-' : '';
+  const abs = Math.abs(num);
+  if (abs >= 10000000) {
+    return `${sign}₹${(abs / 10000000).toFixed(2)} Cr`;
   }
-  if (num >= 100000) {
-    return `₹${(num / 100000).toFixed(2)} Lakh`;
+  if (abs >= 100000) {
+    return `${sign}₹${(abs / 100000).toFixed(2)} Lakh`;
   }
-  return `₹${num.toLocaleString('en-IN')}`;
+  return `${sign}₹${abs.toLocaleString('en-IN')}`;
 };
 
 export const formatDate = (dateStr) => {
   if (!dateStr) return '—';
-  try {
-    const d = new Date(dateStr);
-    return d.toLocaleDateString('en-IN', {
-      day: 'numeric',
-      month: 'short',
-      year: 'numeric',
-    });
-  } catch (e) {
-    return dateStr;
-  }
+  const d = new Date(dateStr);
+  if (Number.isNaN(d.getTime())) return '—';
+  return d.toLocaleDateString('en-IN', {
+    day: 'numeric',
+    month: 'short',
+    year: 'numeric',
+  });
 };
 
 export const formatDateTime = (dateStr) => {
   if (!dateStr) return '—';
-  try {
-    const d = new Date(dateStr);
-    return `${d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })}, ${d.toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' })}`;
-  } catch (e) {
-    return dateStr;
-  }
+  const d = new Date(dateStr);
+  if (Number.isNaN(d.getTime())) return '—';
+  return `${d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })}, ${d.toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' })}`;
 };
 
 export const getStatusBadgeClass = (status) => {
@@ -80,27 +78,37 @@ export const getStatusBadgeClass = (status) => {
   }
 };
 
-export const exportToCSV = (filename, rows) => {
-  if (!rows || !rows.length) return;
-  const separator = ',';
+export const sanitizeCsvCell = (rawValue) => {
+  if (rawValue === null || rawValue === undefined) return '';
+  let str;
+  if (rawValue instanceof Date) {
+    str = Number.isNaN(rawValue.getTime()) ? '' : rawValue.toISOString();
+  } else if (typeof rawValue === 'object') {
+    str = JSON.stringify(rawValue);
+  } else {
+    str = String(rawValue);
+  }
+
+  // Guard against CSV formula injection in Excel / Google Sheets
+  if (/^[=+\-@\t\r]/.test(str)) {
+    str = `'${str}`;
+  }
+
+  const escaped = str.replace(/"/g, '""');
+  return str.search(/("|,|\n|\r)/) >= 0 ? `"${escaped}"` : escaped;
+};
+
+export const buildCsvContent = (rows) => {
+  if (!Array.isArray(rows) || !rows.length) return '';
   const keys = Object.keys(rows[0]);
-  const csvContent =
-    keys.join(separator) +
-    '\n' +
-    rows
-      .map((row) => {
-        return keys
-          .map((k) => {
-            let cell = row[k] === null || row[k] === undefined ? '' : row[k];
-            cell = cell instanceof Date ? cell.toLocaleString() : cell.toString().replace(/"/g, '""');
-            if (cell.search(/("|,|\n)/g) >= 0) {
-              cell = `"${cell}"`;
-            }
-            return cell;
-          })
-          .join(separator);
-      })
-      .join('\n');
+  const header = keys.map((k) => sanitizeCsvCell(k)).join(',');
+  const body = rows.map((row) => keys.map((k) => sanitizeCsvCell(row[k])).join(',')).join('\n');
+  return `${header}\n${body}`;
+};
+
+export const exportToCSV = (filename, rows) => {
+  const csvContent = buildCsvContent(rows);
+  if (!csvContent) return;
 
   const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
   const link = document.createElement('a');
@@ -112,5 +120,6 @@ export const exportToCSV = (filename, rows) => {
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
+    URL.revokeObjectURL(url);
   }
 };
