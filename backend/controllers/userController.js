@@ -2,6 +2,9 @@ const User = require('../models/User');
 const Lead = require('../models/Lead');
 const Deal = require('../models/Deal');
 const SiteVisit = require('../models/SiteVisit');
+const { pickAllowedFields } = require('../utils/pickFields');
+
+const USER_UPDATABLE_FIELDS = ['name', 'phone', 'role', 'location', 'status', 'avatar'];
 
 exports.getUsers = async (req, res, next) => {
   try {
@@ -57,6 +60,12 @@ exports.getUserById = async (req, res, next) => {
 exports.createUser = async (req, res, next) => {
   try {
     const { name, email, password, phone, role, location } = req.body;
+    const requestedRole = role || 'AGENT';
+
+    if (requestedRole === 'ADMIN' && req.user && req.user.role !== 'ADMIN') {
+      return res.status(403).json({ success: false, message: 'Only ADMIN users can create ADMIN accounts' });
+    }
+
     const userExists = await User.findOne({ email });
     if (userExists) {
       return res.status(400).json({ success: false, message: 'User with this email already exists' });
@@ -67,7 +76,7 @@ exports.createUser = async (req, res, next) => {
       email,
       password: password || 'Agent@123',
       phone: phone || '',
-      role: role || 'AGENT',
+      role: requestedRole,
       location: location || 'Hyderabad',
     });
 
@@ -84,7 +93,12 @@ exports.updateUser = async (req, res, next) => {
       return res.status(404).json({ success: false, message: 'User not found' });
     }
 
-    Object.assign(user, req.body);
+    const updates = pickAllowedFields(req.body, USER_UPDATABLE_FIELDS);
+    if (updates.role === 'ADMIN' && req.user && req.user.role !== 'ADMIN') {
+      return res.status(403).json({ success: false, message: 'Only ADMIN users can assign ADMIN role' });
+    }
+
+    Object.assign(user, updates);
     await user.save();
 
     res.status(200).json({ success: true, data: user });

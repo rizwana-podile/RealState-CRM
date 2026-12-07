@@ -1,5 +1,18 @@
 const Task = require('../models/Task');
 const Notification = require('../models/Notification');
+const { pickAllowedFields } = require('../utils/pickFields');
+
+const TASK_ALLOWED_FIELDS = [
+  'title',
+  'description',
+  'assignedUser',
+  'priority',
+  'dueDate',
+  'relatedLead',
+  'relatedCustomer',
+  'relatedProperty',
+  'status',
+];
 
 // @desc    Get all tasks
 // @route   GET /api/tasks
@@ -41,7 +54,7 @@ exports.getTasks = async (req, res, next) => {
 // @access  Private
 exports.createTask = async (req, res, next) => {
   try {
-    const taskData = { ...req.body };
+    const taskData = pickAllowedFields(req.body, TASK_ALLOWED_FIELDS);
     if (!taskData.assignedUser) {
       taskData.assignedUser = req.user._id;
     }
@@ -75,11 +88,14 @@ exports.updateTask = async (req, res, next) => {
       return res.status(404).json({ success: false, message: 'Task not found' });
     }
 
-    if (req.body.status === 'Completed' && task.status !== 'Completed') {
+    const updates = pickAllowedFields(req.body, TASK_ALLOWED_FIELDS);
+    if (updates.status === 'Completed' && task.status !== 'Completed') {
       task.completedAt = new Date();
+    } else if (updates.status && updates.status !== 'Completed') {
+      task.completedAt = undefined;
     }
 
-    Object.assign(task, req.body);
+    Object.assign(task, updates);
     await task.save();
 
     const updated = await Task.findById(task._id).populate('assignedUser', 'name email');

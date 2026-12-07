@@ -2,6 +2,21 @@ const SiteVisit = require('../models/SiteVisit');
 const Property = require('../models/Property');
 const Customer = require('../models/Customer');
 const Notification = require('../models/Notification');
+const { pickAllowedFields } = require('../utils/pickFields');
+
+const SITE_VISIT_ALLOWED_FIELDS = [
+  'customer',
+  'lead',
+  'property',
+  'agent',
+  'date',
+  'time',
+  'location',
+  'status',
+  'notes',
+  'feedback',
+  'rating',
+];
 
 // @desc    Get all site visits with filters
 // @route   GET /api/site-visits
@@ -67,7 +82,7 @@ exports.getSiteVisitById = async (req, res, next) => {
 // @access  Private
 exports.createSiteVisit = async (req, res, next) => {
   try {
-    const visitData = { ...req.body };
+    const visitData = pickAllowedFields(req.body, SITE_VISIT_ALLOWED_FIELDS);
     if (!visitData.agent) {
       visitData.agent = req.user._id;
     }
@@ -119,7 +134,8 @@ exports.updateSiteVisit = async (req, res, next) => {
       return res.status(404).json({ success: false, message: 'Site visit not found' });
     }
 
-    Object.assign(visit, req.body);
+    const updates = pickAllowedFields(req.body, SITE_VISIT_ALLOWED_FIELDS);
+    Object.assign(visit, updates);
     await visit.save();
 
     const updated = await SiteVisit.findById(visit._id)

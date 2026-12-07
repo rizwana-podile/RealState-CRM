@@ -2,6 +2,20 @@ const FollowUp = require('../models/FollowUp');
 const Customer = require('../models/Customer');
 const Lead = require('../models/Lead');
 const Notification = require('../models/Notification');
+const { pickAllowedFields } = require('../utils/pickFields');
+
+const FOLLOW_UP_ALLOWED_FIELDS = [
+  'lead',
+  'customer',
+  'agent',
+  'date',
+  'time',
+  'type',
+  'priority',
+  'notes',
+  'status',
+  'outcome',
+];
 
 // @desc    Get all follow-ups with filtering
 // @route   GET /api/follow-ups
@@ -49,7 +63,7 @@ exports.getFollowUps = async (req, res, next) => {
 // @access  Private
 exports.createFollowUp = async (req, res, next) => {
   try {
-    const data = { ...req.body };
+    const data = pickAllowedFields(req.body, FOLLOW_UP_ALLOWED_FIELDS);
     if (!data.agent) {
       data.agent = req.user._id;
     }
@@ -93,7 +107,8 @@ exports.updateFollowUp = async (req, res, next) => {
       return res.status(404).json({ success: false, message: 'Follow-up not found' });
     }
 
-    Object.assign(followUp, req.body);
+    const updates = pickAllowedFields(req.body, FOLLOW_UP_ALLOWED_FIELDS);
+    Object.assign(followUp, updates);
     await followUp.save();
 
     res.status(200).json({ success: true, data: followUp });
