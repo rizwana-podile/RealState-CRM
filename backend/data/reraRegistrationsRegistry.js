@@ -19,8 +19,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10001"
   },
   {
@@ -38,8 +38,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10002"
   },
   {
@@ -57,8 +57,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10003"
   },
   {
@@ -76,8 +76,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10004"
   },
   {
@@ -95,8 +95,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10005"
   },
   {
@@ -114,8 +114,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10006"
   },
   {
@@ -133,8 +133,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10007"
   },
   {
@@ -152,8 +152,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10008"
   },
   {
@@ -171,8 +171,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10009"
   },
   {
@@ -190,8 +190,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10010"
   },
   {
@@ -209,8 +209,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10011"
   },
   {
@@ -228,8 +228,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10012"
   },
   {
@@ -247,8 +247,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10013"
   },
   {
@@ -266,8 +266,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10014"
   },
   {
@@ -285,8 +285,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10015"
   },
   {
@@ -304,8 +304,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10016"
   },
   {
@@ -323,8 +323,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10017"
   },
   {
@@ -342,8 +342,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10018"
   },
   {
@@ -361,8 +361,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10019"
   },
   {
@@ -380,8 +380,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10020"
   },
   {
@@ -399,8 +399,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10021"
   },
   {
@@ -418,8 +418,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10022"
   },
   {
@@ -437,8 +437,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10023"
   },
   {
@@ -456,8 +456,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10024"
   },
   {
@@ -475,8 +475,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10025"
   },
   {
@@ -494,8 +494,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10026"
   },
   {
@@ -513,8 +513,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10027"
   },
   {
@@ -532,8 +532,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10028"
   },
   {
@@ -551,8 +551,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10029"
   },
   {
@@ -570,8 +570,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10030"
   },
   {
@@ -589,8 +589,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10031"
   },
   {
@@ -608,8 +608,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10032"
   },
   {
@@ -627,8 +627,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10033"
   },
   {
@@ -646,8 +646,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10034"
   },
   {
@@ -665,8 +665,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10035"
   },
   {
@@ -684,8 +684,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10036"
   },
   {
@@ -703,8 +703,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10037"
   },
   {
@@ -722,8 +722,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10038"
   },
   {
@@ -741,8 +741,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10039"
   },
   {
@@ -760,8 +760,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10040"
   },
   {
@@ -779,8 +779,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10041"
   },
   {
@@ -798,8 +798,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10042"
   },
   {
@@ -817,8 +817,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10043"
   },
   {
@@ -836,8 +836,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10044"
   },
   {
@@ -855,8 +855,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10045"
   },
   {
@@ -874,8 +874,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10046"
   },
   {
@@ -893,8 +893,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10047"
   },
   {
@@ -912,8 +912,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10048"
   },
   {
@@ -931,8 +931,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10049"
   },
   {
@@ -950,8 +950,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10050"
   },
   {
@@ -969,8 +969,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10051"
   },
   {
@@ -988,8 +988,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10052"
   },
   {
@@ -1007,8 +1007,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10053"
   },
   {
@@ -1026,8 +1026,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10054"
   },
   {
@@ -1045,8 +1045,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10055"
   },
   {
@@ -1064,8 +1064,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10056"
   },
   {
@@ -1083,8 +1083,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10057"
   },
   {
@@ -1102,8 +1102,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10058"
   },
   {
@@ -1121,8 +1121,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10059"
   },
   {
@@ -1140,8 +1140,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-HYD-10060"
   },
   {
@@ -1159,8 +1159,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10061"
   },
   {
@@ -1178,8 +1178,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10062"
   },
   {
@@ -1197,8 +1197,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10063"
   },
   {
@@ -1216,8 +1216,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10064"
   },
   {
@@ -1235,8 +1235,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10065"
   },
   {
@@ -1254,8 +1254,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10066"
   },
   {
@@ -1273,8 +1273,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10067"
   },
   {
@@ -1292,8 +1292,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10068"
   },
   {
@@ -1311,8 +1311,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10069"
   },
   {
@@ -1330,8 +1330,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10070"
   },
   {
@@ -1349,8 +1349,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10071"
   },
   {
@@ -1368,8 +1368,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10072"
   },
   {
@@ -1387,8 +1387,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10073"
   },
   {
@@ -1406,8 +1406,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10074"
   },
   {
@@ -1425,8 +1425,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10075"
   },
   {
@@ -1444,8 +1444,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10076"
   },
   {
@@ -1463,8 +1463,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10077"
   },
   {
@@ -1482,8 +1482,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10078"
   },
   {
@@ -1501,8 +1501,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10079"
   },
   {
@@ -1520,8 +1520,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10080"
   },
   {
@@ -1539,8 +1539,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10081"
   },
   {
@@ -1558,8 +1558,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10082"
   },
   {
@@ -1577,8 +1577,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10083"
   },
   {
@@ -1596,8 +1596,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10084"
   },
   {
@@ -1615,8 +1615,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10085"
   },
   {
@@ -1634,8 +1634,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10086"
   },
   {
@@ -1653,8 +1653,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10087"
   },
   {
@@ -1672,8 +1672,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10088"
   },
   {
@@ -1691,8 +1691,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10089"
   },
   {
@@ -1710,8 +1710,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10090"
   },
   {
@@ -1729,8 +1729,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10091"
   },
   {
@@ -1748,8 +1748,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10092"
   },
   {
@@ -1767,8 +1767,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10093"
   },
   {
@@ -1786,8 +1786,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10094"
   },
   {
@@ -1805,8 +1805,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10095"
   },
   {
@@ -1824,8 +1824,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10096"
   },
   {
@@ -1843,8 +1843,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10097"
   },
   {
@@ -1862,8 +1862,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10098"
   },
   {
@@ -1881,8 +1881,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10099"
   },
   {
@@ -1900,8 +1900,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10100"
   },
   {
@@ -1919,8 +1919,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10101"
   },
   {
@@ -1938,8 +1938,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10102"
   },
   {
@@ -1957,8 +1957,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10103"
   },
   {
@@ -1976,8 +1976,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10104"
   },
   {
@@ -1995,8 +1995,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10105"
   },
   {
@@ -2014,8 +2014,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10106"
   },
   {
@@ -2033,8 +2033,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10107"
   },
   {
@@ -2052,8 +2052,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10108"
   },
   {
@@ -2071,8 +2071,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10109"
   },
   {
@@ -2090,8 +2090,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10110"
   },
   {
@@ -2109,8 +2109,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10111"
   },
   {
@@ -2128,8 +2128,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10112"
   },
   {
@@ -2147,8 +2147,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10113"
   },
   {
@@ -2166,8 +2166,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10114"
   },
   {
@@ -2185,8 +2185,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10115"
   },
   {
@@ -2204,8 +2204,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10116"
   },
   {
@@ -2223,8 +2223,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10117"
   },
   {
@@ -2242,8 +2242,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10118"
   },
   {
@@ -2261,8 +2261,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10119"
   },
   {
@@ -2280,8 +2280,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-WAR-10120"
   },
   {
@@ -2299,8 +2299,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10121"
   },
   {
@@ -2318,8 +2318,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10122"
   },
   {
@@ -2337,8 +2337,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10123"
   },
   {
@@ -2356,8 +2356,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10124"
   },
   {
@@ -2375,8 +2375,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10125"
   },
   {
@@ -2394,8 +2394,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10126"
   },
   {
@@ -2413,8 +2413,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10127"
   },
   {
@@ -2432,8 +2432,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10128"
   },
   {
@@ -2451,8 +2451,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10129"
   },
   {
@@ -2470,8 +2470,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10130"
   },
   {
@@ -2489,8 +2489,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10131"
   },
   {
@@ -2508,8 +2508,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10132"
   },
   {
@@ -2527,8 +2527,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10133"
   },
   {
@@ -2546,8 +2546,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10134"
   },
   {
@@ -2565,8 +2565,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10135"
   },
   {
@@ -2584,8 +2584,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10136"
   },
   {
@@ -2603,8 +2603,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10137"
   },
   {
@@ -2622,8 +2622,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10138"
   },
   {
@@ -2641,8 +2641,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10139"
   },
   {
@@ -2660,8 +2660,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10140"
   },
   {
@@ -2679,8 +2679,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10141"
   },
   {
@@ -2698,8 +2698,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10142"
   },
   {
@@ -2717,8 +2717,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10143"
   },
   {
@@ -2736,8 +2736,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10144"
   },
   {
@@ -2755,8 +2755,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10145"
   },
   {
@@ -2774,8 +2774,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10146"
   },
   {
@@ -2793,8 +2793,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10147"
   },
   {
@@ -2812,8 +2812,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10148"
   },
   {
@@ -2831,8 +2831,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10149"
   },
   {
@@ -2850,8 +2850,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10150"
   },
   {
@@ -2869,8 +2869,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10151"
   },
   {
@@ -2888,8 +2888,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10152"
   },
   {
@@ -2907,8 +2907,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10153"
   },
   {
@@ -2926,8 +2926,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10154"
   },
   {
@@ -2945,8 +2945,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10155"
   },
   {
@@ -2964,8 +2964,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10156"
   },
   {
@@ -2983,8 +2983,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10157"
   },
   {
@@ -3002,8 +3002,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10158"
   },
   {
@@ -3021,8 +3021,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10159"
   },
   {
@@ -3040,8 +3040,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10160"
   },
   {
@@ -3059,8 +3059,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10161"
   },
   {
@@ -3078,8 +3078,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10162"
   },
   {
@@ -3097,8 +3097,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10163"
   },
   {
@@ -3116,8 +3116,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10164"
   },
   {
@@ -3135,8 +3135,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10165"
   },
   {
@@ -3154,8 +3154,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10166"
   },
   {
@@ -3173,8 +3173,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10167"
   },
   {
@@ -3192,8 +3192,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10168"
   },
   {
@@ -3211,8 +3211,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10169"
   },
   {
@@ -3230,8 +3230,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10170"
   },
   {
@@ -3249,8 +3249,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10171"
   },
   {
@@ -3268,8 +3268,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10172"
   },
   {
@@ -3287,8 +3287,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10173"
   },
   {
@@ -3306,8 +3306,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10174"
   },
   {
@@ -3325,8 +3325,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10175"
   },
   {
@@ -3344,8 +3344,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10176"
   },
   {
@@ -3363,8 +3363,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10177"
   },
   {
@@ -3382,8 +3382,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10178"
   },
   {
@@ -3401,8 +3401,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10179"
   },
   {
@@ -3420,8 +3420,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NIZ-10180"
   },
   {
@@ -3439,8 +3439,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10181"
   },
   {
@@ -3458,8 +3458,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10182"
   },
   {
@@ -3477,8 +3477,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10183"
   },
   {
@@ -3496,8 +3496,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10184"
   },
   {
@@ -3515,8 +3515,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10185"
   },
   {
@@ -3534,8 +3534,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10186"
   },
   {
@@ -3553,8 +3553,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10187"
   },
   {
@@ -3572,8 +3572,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10188"
   },
   {
@@ -3591,8 +3591,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10189"
   },
   {
@@ -3610,8 +3610,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10190"
   },
   {
@@ -3629,8 +3629,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10191"
   },
   {
@@ -3648,8 +3648,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10192"
   },
   {
@@ -3667,8 +3667,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10193"
   },
   {
@@ -3686,8 +3686,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10194"
   },
   {
@@ -3705,8 +3705,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10195"
   },
   {
@@ -3724,8 +3724,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10196"
   },
   {
@@ -3743,8 +3743,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10197"
   },
   {
@@ -3762,8 +3762,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10198"
   },
   {
@@ -3781,8 +3781,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10199"
   },
   {
@@ -3800,8 +3800,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10200"
   },
   {
@@ -3819,8 +3819,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10201"
   },
   {
@@ -3838,8 +3838,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10202"
   },
   {
@@ -3857,8 +3857,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10203"
   },
   {
@@ -3876,8 +3876,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10204"
   },
   {
@@ -3895,8 +3895,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10205"
   },
   {
@@ -3914,8 +3914,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10206"
   },
   {
@@ -3933,8 +3933,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10207"
   },
   {
@@ -3952,8 +3952,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10208"
   },
   {
@@ -3971,8 +3971,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10209"
   },
   {
@@ -3990,8 +3990,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10210"
   },
   {
@@ -4009,8 +4009,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10211"
   },
   {
@@ -4028,8 +4028,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10212"
   },
   {
@@ -4047,8 +4047,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10213"
   },
   {
@@ -4066,8 +4066,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10214"
   },
   {
@@ -4085,8 +4085,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10215"
   },
   {
@@ -4104,8 +4104,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10216"
   },
   {
@@ -4123,8 +4123,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10217"
   },
   {
@@ -4142,8 +4142,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10218"
   },
   {
@@ -4161,8 +4161,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10219"
   },
   {
@@ -4180,8 +4180,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10220"
   },
   {
@@ -4199,8 +4199,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10221"
   },
   {
@@ -4218,8 +4218,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10222"
   },
   {
@@ -4237,8 +4237,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10223"
   },
   {
@@ -4256,8 +4256,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10224"
   },
   {
@@ -4275,8 +4275,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10225"
   },
   {
@@ -4294,8 +4294,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10226"
   },
   {
@@ -4313,8 +4313,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10227"
   },
   {
@@ -4332,8 +4332,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10228"
   },
   {
@@ -4351,8 +4351,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10229"
   },
   {
@@ -4370,8 +4370,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10230"
   },
   {
@@ -4389,8 +4389,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10231"
   },
   {
@@ -4408,8 +4408,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10232"
   },
   {
@@ -4427,8 +4427,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10233"
   },
   {
@@ -4446,8 +4446,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10234"
   },
   {
@@ -4465,8 +4465,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10235"
   },
   {
@@ -4484,8 +4484,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10236"
   },
   {
@@ -4503,8 +4503,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10237"
   },
   {
@@ -4522,8 +4522,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10238"
   },
   {
@@ -4541,8 +4541,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10239"
   },
   {
@@ -4560,8 +4560,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KAR-10240"
   },
   {
@@ -4579,8 +4579,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10241"
   },
   {
@@ -4598,8 +4598,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10242"
   },
   {
@@ -4617,8 +4617,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10243"
   },
   {
@@ -4636,8 +4636,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10244"
   },
   {
@@ -4655,8 +4655,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10245"
   },
   {
@@ -4674,8 +4674,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10246"
   },
   {
@@ -4693,8 +4693,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10247"
   },
   {
@@ -4712,8 +4712,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10248"
   },
   {
@@ -4731,8 +4731,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10249"
   },
   {
@@ -4750,8 +4750,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10250"
   },
   {
@@ -4769,8 +4769,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10251"
   },
   {
@@ -4788,8 +4788,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10252"
   },
   {
@@ -4807,8 +4807,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10253"
   },
   {
@@ -4826,8 +4826,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10254"
   },
   {
@@ -4845,8 +4845,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10255"
   },
   {
@@ -4864,8 +4864,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10256"
   },
   {
@@ -4883,8 +4883,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10257"
   },
   {
@@ -4902,8 +4902,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10258"
   },
   {
@@ -4921,8 +4921,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10259"
   },
   {
@@ -4940,8 +4940,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10260"
   },
   {
@@ -4959,8 +4959,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10261"
   },
   {
@@ -4978,8 +4978,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10262"
   },
   {
@@ -4997,8 +4997,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10263"
   },
   {
@@ -5016,8 +5016,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10264"
   },
   {
@@ -5035,8 +5035,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10265"
   },
   {
@@ -5054,8 +5054,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10266"
   },
   {
@@ -5073,8 +5073,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10267"
   },
   {
@@ -5092,8 +5092,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10268"
   },
   {
@@ -5111,8 +5111,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10269"
   },
   {
@@ -5130,8 +5130,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10270"
   },
   {
@@ -5149,8 +5149,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10271"
   },
   {
@@ -5168,8 +5168,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10272"
   },
   {
@@ -5187,8 +5187,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10273"
   },
   {
@@ -5206,8 +5206,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10274"
   },
   {
@@ -5225,8 +5225,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10275"
   },
   {
@@ -5244,8 +5244,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10276"
   },
   {
@@ -5263,8 +5263,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10277"
   },
   {
@@ -5282,8 +5282,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10278"
   },
   {
@@ -5301,8 +5301,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10279"
   },
   {
@@ -5320,8 +5320,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10280"
   },
   {
@@ -5339,8 +5339,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10281"
   },
   {
@@ -5358,8 +5358,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10282"
   },
   {
@@ -5377,8 +5377,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10283"
   },
   {
@@ -5396,8 +5396,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10284"
   },
   {
@@ -5415,8 +5415,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10285"
   },
   {
@@ -5434,8 +5434,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10286"
   },
   {
@@ -5453,8 +5453,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10287"
   },
   {
@@ -5472,8 +5472,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10288"
   },
   {
@@ -5491,8 +5491,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10289"
   },
   {
@@ -5510,8 +5510,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10290"
   },
   {
@@ -5529,8 +5529,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10291"
   },
   {
@@ -5548,8 +5548,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10292"
   },
   {
@@ -5567,8 +5567,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10293"
   },
   {
@@ -5586,8 +5586,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10294"
   },
   {
@@ -5605,8 +5605,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10295"
   },
   {
@@ -5624,8 +5624,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10296"
   },
   {
@@ -5643,8 +5643,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10297"
   },
   {
@@ -5662,8 +5662,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10298"
   },
   {
@@ -5681,8 +5681,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10299"
   },
   {
@@ -5700,8 +5700,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-KHA-10300"
   },
   {
@@ -5719,8 +5719,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10301"
   },
   {
@@ -5738,8 +5738,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10302"
   },
   {
@@ -5757,8 +5757,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10303"
   },
   {
@@ -5776,8 +5776,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10304"
   },
   {
@@ -5795,8 +5795,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10305"
   },
   {
@@ -5814,8 +5814,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10306"
   },
   {
@@ -5833,8 +5833,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10307"
   },
   {
@@ -5852,8 +5852,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10308"
   },
   {
@@ -5871,8 +5871,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10309"
   },
   {
@@ -5890,8 +5890,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10310"
   },
   {
@@ -5909,8 +5909,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10311"
   },
   {
@@ -5928,8 +5928,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10312"
   },
   {
@@ -5947,8 +5947,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10313"
   },
   {
@@ -5966,8 +5966,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10314"
   },
   {
@@ -5985,8 +5985,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10315"
   },
   {
@@ -6004,8 +6004,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10316"
   },
   {
@@ -6023,8 +6023,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10317"
   },
   {
@@ -6042,8 +6042,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10318"
   },
   {
@@ -6061,8 +6061,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10319"
   },
   {
@@ -6080,8 +6080,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10320"
   },
   {
@@ -6099,8 +6099,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10321"
   },
   {
@@ -6118,8 +6118,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10322"
   },
   {
@@ -6137,8 +6137,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10323"
   },
   {
@@ -6156,8 +6156,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10324"
   },
   {
@@ -6175,8 +6175,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10325"
   },
   {
@@ -6194,8 +6194,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10326"
   },
   {
@@ -6213,8 +6213,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10327"
   },
   {
@@ -6232,8 +6232,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10328"
   },
   {
@@ -6251,8 +6251,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10329"
   },
   {
@@ -6270,8 +6270,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10330"
   },
   {
@@ -6289,8 +6289,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10331"
   },
   {
@@ -6308,8 +6308,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10332"
   },
   {
@@ -6327,8 +6327,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10333"
   },
   {
@@ -6346,8 +6346,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10334"
   },
   {
@@ -6365,8 +6365,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10335"
   },
   {
@@ -6384,8 +6384,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10336"
   },
   {
@@ -6403,8 +6403,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10337"
   },
   {
@@ -6422,8 +6422,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10338"
   },
   {
@@ -6441,8 +6441,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10339"
   },
   {
@@ -6460,8 +6460,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10340"
   },
   {
@@ -6479,8 +6479,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10341"
   },
   {
@@ -6498,8 +6498,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10342"
   },
   {
@@ -6517,8 +6517,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10343"
   },
   {
@@ -6536,8 +6536,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10344"
   },
   {
@@ -6555,8 +6555,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10345"
   },
   {
@@ -6574,8 +6574,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10346"
   },
   {
@@ -6593,8 +6593,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10347"
   },
   {
@@ -6612,8 +6612,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10348"
   },
   {
@@ -6631,8 +6631,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10349"
   },
   {
@@ -6650,8 +6650,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10350"
   },
   {
@@ -6669,8 +6669,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10351"
   },
   {
@@ -6688,8 +6688,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10352"
   },
   {
@@ -6707,8 +6707,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10353"
   },
   {
@@ -6726,8 +6726,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10354"
   },
   {
@@ -6745,8 +6745,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10355"
   },
   {
@@ -6764,8 +6764,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10356"
   },
   {
@@ -6783,8 +6783,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10357"
   },
   {
@@ -6802,8 +6802,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10358"
   },
   {
@@ -6821,8 +6821,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10359"
   },
   {
@@ -6840,8 +6840,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIS-10360"
   },
   {
@@ -6859,8 +6859,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10361"
   },
   {
@@ -6878,8 +6878,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10362"
   },
   {
@@ -6897,8 +6897,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10363"
   },
   {
@@ -6916,8 +6916,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10364"
   },
   {
@@ -6935,8 +6935,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10365"
   },
   {
@@ -6954,8 +6954,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10366"
   },
   {
@@ -6973,8 +6973,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10367"
   },
   {
@@ -6992,8 +6992,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10368"
   },
   {
@@ -7011,8 +7011,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10369"
   },
   {
@@ -7030,8 +7030,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10370"
   },
   {
@@ -7049,8 +7049,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10371"
   },
   {
@@ -7068,8 +7068,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10372"
   },
   {
@@ -7087,8 +7087,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10373"
   },
   {
@@ -7106,8 +7106,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10374"
   },
   {
@@ -7125,8 +7125,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10375"
   },
   {
@@ -7144,8 +7144,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10376"
   },
   {
@@ -7163,8 +7163,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10377"
   },
   {
@@ -7182,8 +7182,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10378"
   },
   {
@@ -7201,8 +7201,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10379"
   },
   {
@@ -7220,8 +7220,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10380"
   },
   {
@@ -7239,8 +7239,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10381"
   },
   {
@@ -7258,8 +7258,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10382"
   },
   {
@@ -7277,8 +7277,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10383"
   },
   {
@@ -7296,8 +7296,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10384"
   },
   {
@@ -7315,8 +7315,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10385"
   },
   {
@@ -7334,8 +7334,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10386"
   },
   {
@@ -7353,8 +7353,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10387"
   },
   {
@@ -7372,8 +7372,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10388"
   },
   {
@@ -7391,8 +7391,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10389"
   },
   {
@@ -7410,8 +7410,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10390"
   },
   {
@@ -7429,8 +7429,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10391"
   },
   {
@@ -7448,8 +7448,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10392"
   },
   {
@@ -7467,8 +7467,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10393"
   },
   {
@@ -7486,8 +7486,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10394"
   },
   {
@@ -7505,8 +7505,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10395"
   },
   {
@@ -7524,8 +7524,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10396"
   },
   {
@@ -7543,8 +7543,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10397"
   },
   {
@@ -7562,8 +7562,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10398"
   },
   {
@@ -7581,8 +7581,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10399"
   },
   {
@@ -7600,8 +7600,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10400"
   },
   {
@@ -7619,8 +7619,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10401"
   },
   {
@@ -7638,8 +7638,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10402"
   },
   {
@@ -7657,8 +7657,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10403"
   },
   {
@@ -7676,8 +7676,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10404"
   },
   {
@@ -7695,8 +7695,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10405"
   },
   {
@@ -7714,8 +7714,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10406"
   },
   {
@@ -7733,8 +7733,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10407"
   },
   {
@@ -7752,8 +7752,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10408"
   },
   {
@@ -7771,8 +7771,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10409"
   },
   {
@@ -7790,8 +7790,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10410"
   },
   {
@@ -7809,8 +7809,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10411"
   },
   {
@@ -7828,8 +7828,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10412"
   },
   {
@@ -7847,8 +7847,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10413"
   },
   {
@@ -7866,8 +7866,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10414"
   },
   {
@@ -7885,8 +7885,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10415"
   },
   {
@@ -7904,8 +7904,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10416"
   },
   {
@@ -7923,8 +7923,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10417"
   },
   {
@@ -7942,8 +7942,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10418"
   },
   {
@@ -7961,8 +7961,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10419"
   },
   {
@@ -7980,8 +7980,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-VIJ-10420"
   },
   {
@@ -7999,8 +7999,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10421"
   },
   {
@@ -8018,8 +8018,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10422"
   },
   {
@@ -8037,8 +8037,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10423"
   },
   {
@@ -8056,8 +8056,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10424"
   },
   {
@@ -8075,8 +8075,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10425"
   },
   {
@@ -8094,8 +8094,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10426"
   },
   {
@@ -8113,8 +8113,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10427"
   },
   {
@@ -8132,8 +8132,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10428"
   },
   {
@@ -8151,8 +8151,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10429"
   },
   {
@@ -8170,8 +8170,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10430"
   },
   {
@@ -8189,8 +8189,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10431"
   },
   {
@@ -8208,8 +8208,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10432"
   },
   {
@@ -8227,8 +8227,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10433"
   },
   {
@@ -8246,8 +8246,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10434"
   },
   {
@@ -8265,8 +8265,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10435"
   },
   {
@@ -8284,8 +8284,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10436"
   },
   {
@@ -8303,8 +8303,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10437"
   },
   {
@@ -8322,8 +8322,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10438"
   },
   {
@@ -8341,8 +8341,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10439"
   },
   {
@@ -8360,8 +8360,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10440"
   },
   {
@@ -8379,8 +8379,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10441"
   },
   {
@@ -8398,8 +8398,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10442"
   },
   {
@@ -8417,8 +8417,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10443"
   },
   {
@@ -8436,8 +8436,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10444"
   },
   {
@@ -8455,8 +8455,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10445"
   },
   {
@@ -8474,8 +8474,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10446"
   },
   {
@@ -8493,8 +8493,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10447"
   },
   {
@@ -8512,8 +8512,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10448"
   },
   {
@@ -8531,8 +8531,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10449"
   },
   {
@@ -8550,8 +8550,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10450"
   },
   {
@@ -8569,8 +8569,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10451"
   },
   {
@@ -8588,8 +8588,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10452"
   },
   {
@@ -8607,8 +8607,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10453"
   },
   {
@@ -8626,8 +8626,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10454"
   },
   {
@@ -8645,8 +8645,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10455"
   },
   {
@@ -8664,8 +8664,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10456"
   },
   {
@@ -8683,8 +8683,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10457"
   },
   {
@@ -8702,8 +8702,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10458"
   },
   {
@@ -8721,8 +8721,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10459"
   },
   {
@@ -8740,8 +8740,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10460"
   },
   {
@@ -8759,8 +8759,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10461"
   },
   {
@@ -8778,8 +8778,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10462"
   },
   {
@@ -8797,8 +8797,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10463"
   },
   {
@@ -8816,8 +8816,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10464"
   },
   {
@@ -8835,8 +8835,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10465"
   },
   {
@@ -8854,8 +8854,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10466"
   },
   {
@@ -8873,8 +8873,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10467"
   },
   {
@@ -8892,8 +8892,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10468"
   },
   {
@@ -8911,8 +8911,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10469"
   },
   {
@@ -8930,8 +8930,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10470"
   },
   {
@@ -8949,8 +8949,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10471"
   },
   {
@@ -8968,8 +8968,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10472"
   },
   {
@@ -8987,8 +8987,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10473"
   },
   {
@@ -9006,8 +9006,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10474"
   },
   {
@@ -9025,8 +9025,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10475"
   },
   {
@@ -9044,8 +9044,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10476"
   },
   {
@@ -9063,8 +9063,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10477"
   },
   {
@@ -9082,8 +9082,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10478"
   },
   {
@@ -9101,8 +9101,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10479"
   },
   {
@@ -9120,8 +9120,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-GUN-10480"
   },
   {
@@ -9139,8 +9139,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10481"
   },
   {
@@ -9158,8 +9158,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10482"
   },
   {
@@ -9177,8 +9177,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10483"
   },
   {
@@ -9196,8 +9196,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10484"
   },
   {
@@ -9215,8 +9215,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10485"
   },
   {
@@ -9234,8 +9234,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10486"
   },
   {
@@ -9253,8 +9253,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10487"
   },
   {
@@ -9272,8 +9272,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10488"
   },
   {
@@ -9291,8 +9291,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10489"
   },
   {
@@ -9310,8 +9310,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10490"
   },
   {
@@ -9329,8 +9329,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10491"
   },
   {
@@ -9348,8 +9348,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10492"
   },
   {
@@ -9367,8 +9367,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10493"
   },
   {
@@ -9386,8 +9386,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10494"
   },
   {
@@ -9405,8 +9405,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10495"
   },
   {
@@ -9424,8 +9424,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10496"
   },
   {
@@ -9443,8 +9443,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10497"
   },
   {
@@ -9462,8 +9462,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10498"
   },
   {
@@ -9481,8 +9481,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10499"
   },
   {
@@ -9500,8 +9500,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10500"
   },
   {
@@ -9519,8 +9519,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10501"
   },
   {
@@ -9538,8 +9538,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10502"
   },
   {
@@ -9557,8 +9557,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10503"
   },
   {
@@ -9576,8 +9576,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10504"
   },
   {
@@ -9595,8 +9595,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10505"
   },
   {
@@ -9614,8 +9614,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10506"
   },
   {
@@ -9633,8 +9633,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10507"
   },
   {
@@ -9652,8 +9652,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10508"
   },
   {
@@ -9671,8 +9671,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10509"
   },
   {
@@ -9690,8 +9690,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10510"
   },
   {
@@ -9709,8 +9709,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10511"
   },
   {
@@ -9728,8 +9728,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10512"
   },
   {
@@ -9747,8 +9747,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10513"
   },
   {
@@ -9766,8 +9766,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10514"
   },
   {
@@ -9785,8 +9785,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10515"
   },
   {
@@ -9804,8 +9804,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10516"
   },
   {
@@ -9823,8 +9823,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10517"
   },
   {
@@ -9842,8 +9842,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10518"
   },
   {
@@ -9861,8 +9861,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10519"
   },
   {
@@ -9880,8 +9880,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10520"
   },
   {
@@ -9899,8 +9899,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10521"
   },
   {
@@ -9918,8 +9918,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10522"
   },
   {
@@ -9937,8 +9937,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10523"
   },
   {
@@ -9956,8 +9956,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10524"
   },
   {
@@ -9975,8 +9975,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10525"
   },
   {
@@ -9994,8 +9994,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10526"
   },
   {
@@ -10013,8 +10013,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10527"
   },
   {
@@ -10032,8 +10032,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10528"
   },
   {
@@ -10051,8 +10051,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10529"
   },
   {
@@ -10070,8 +10070,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10530"
   },
   {
@@ -10089,8 +10089,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10531"
   },
   {
@@ -10108,8 +10108,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10532"
   },
   {
@@ -10127,8 +10127,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10533"
   },
   {
@@ -10146,8 +10146,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10534"
   },
   {
@@ -10165,8 +10165,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10535"
   },
   {
@@ -10184,8 +10184,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10536"
   },
   {
@@ -10203,8 +10203,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10537"
   },
   {
@@ -10222,8 +10222,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10538"
   },
   {
@@ -10241,8 +10241,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10539"
   },
   {
@@ -10260,8 +10260,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-TIR-10540"
   },
   {
@@ -10279,8 +10279,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10541"
   },
   {
@@ -10298,8 +10298,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10542"
   },
   {
@@ -10317,8 +10317,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10543"
   },
   {
@@ -10336,8 +10336,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10544"
   },
   {
@@ -10355,8 +10355,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10545"
   },
   {
@@ -10374,8 +10374,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10546"
   },
   {
@@ -10393,8 +10393,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10547"
   },
   {
@@ -10412,8 +10412,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10548"
   },
   {
@@ -10431,8 +10431,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10549"
   },
   {
@@ -10450,8 +10450,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10550"
   },
   {
@@ -10469,8 +10469,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10551"
   },
   {
@@ -10488,8 +10488,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10552"
   },
   {
@@ -10507,8 +10507,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10553"
   },
   {
@@ -10526,8 +10526,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10554"
   },
   {
@@ -10545,8 +10545,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10555"
   },
   {
@@ -10564,8 +10564,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10556"
   },
   {
@@ -10583,8 +10583,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10557"
   },
   {
@@ -10602,8 +10602,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10558"
   },
   {
@@ -10621,8 +10621,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10559"
   },
   {
@@ -10640,8 +10640,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10560"
   },
   {
@@ -10659,8 +10659,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10561"
   },
   {
@@ -10678,8 +10678,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10562"
   },
   {
@@ -10697,8 +10697,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10563"
   },
   {
@@ -10716,8 +10716,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10564"
   },
   {
@@ -10735,8 +10735,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10565"
   },
   {
@@ -10754,8 +10754,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10566"
   },
   {
@@ -10773,8 +10773,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10567"
   },
   {
@@ -10792,8 +10792,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10568"
   },
   {
@@ -10811,8 +10811,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10569"
   },
   {
@@ -10830,8 +10830,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10570"
   },
   {
@@ -10849,8 +10849,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10571"
   },
   {
@@ -10868,8 +10868,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10572"
   },
   {
@@ -10887,8 +10887,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10573"
   },
   {
@@ -10906,8 +10906,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10574"
   },
   {
@@ -10925,8 +10925,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10575"
   },
   {
@@ -10944,8 +10944,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10576"
   },
   {
@@ -10963,8 +10963,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10577"
   },
   {
@@ -10982,8 +10982,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10578"
   },
   {
@@ -11001,8 +11001,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10579"
   },
   {
@@ -11020,8 +11020,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10580"
   },
   {
@@ -11039,8 +11039,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10581"
   },
   {
@@ -11058,8 +11058,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10582"
   },
   {
@@ -11077,8 +11077,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10583"
   },
   {
@@ -11096,8 +11096,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10584"
   },
   {
@@ -11115,8 +11115,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10585"
   },
   {
@@ -11134,8 +11134,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10586"
   },
   {
@@ -11153,8 +11153,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10587"
   },
   {
@@ -11172,8 +11172,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10588"
   },
   {
@@ -11191,8 +11191,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10589"
   },
   {
@@ -11210,8 +11210,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10590"
   },
   {
@@ -11229,8 +11229,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10591"
   },
   {
@@ -11248,8 +11248,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10592"
   },
   {
@@ -11267,8 +11267,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10593"
   },
   {
@@ -11286,8 +11286,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10594"
   },
   {
@@ -11305,8 +11305,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10595"
   },
   {
@@ -11324,8 +11324,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10596"
   },
   {
@@ -11343,8 +11343,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10597"
   },
   {
@@ -11362,8 +11362,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10598"
   },
   {
@@ -11381,8 +11381,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10599"
   },
   {
@@ -11400,8 +11400,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-AMA-10600"
   },
   {
@@ -11419,8 +11419,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10601"
   },
   {
@@ -11438,8 +11438,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10602"
   },
   {
@@ -11457,8 +11457,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10603"
   },
   {
@@ -11476,8 +11476,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10604"
   },
   {
@@ -11495,8 +11495,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10605"
   },
   {
@@ -11514,8 +11514,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10606"
   },
   {
@@ -11533,8 +11533,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10607"
   },
   {
@@ -11552,8 +11552,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10608"
   },
   {
@@ -11571,8 +11571,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10609"
   },
   {
@@ -11590,8 +11590,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10610"
   },
   {
@@ -11609,8 +11609,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10611"
   },
   {
@@ -11628,8 +11628,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10612"
   },
   {
@@ -11647,8 +11647,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10613"
   },
   {
@@ -11666,8 +11666,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10614"
   },
   {
@@ -11685,8 +11685,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10615"
   },
   {
@@ -11704,8 +11704,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10616"
   },
   {
@@ -11723,8 +11723,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10617"
   },
   {
@@ -11742,8 +11742,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10618"
   },
   {
@@ -11761,8 +11761,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10619"
   },
   {
@@ -11780,8 +11780,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10620"
   },
   {
@@ -11799,8 +11799,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10621"
   },
   {
@@ -11818,8 +11818,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10622"
   },
   {
@@ -11837,8 +11837,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10623"
   },
   {
@@ -11856,8 +11856,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10624"
   },
   {
@@ -11875,8 +11875,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10625"
   },
   {
@@ -11894,8 +11894,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10626"
   },
   {
@@ -11913,8 +11913,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10627"
   },
   {
@@ -11932,8 +11932,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10628"
   },
   {
@@ -11951,8 +11951,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10629"
   },
   {
@@ -11970,8 +11970,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10630"
   },
   {
@@ -11989,8 +11989,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10631"
   },
   {
@@ -12008,8 +12008,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10632"
   },
   {
@@ -12027,8 +12027,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10633"
   },
   {
@@ -12046,8 +12046,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10634"
   },
   {
@@ -12065,8 +12065,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10635"
   },
   {
@@ -12084,8 +12084,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10636"
   },
   {
@@ -12103,8 +12103,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10637"
   },
   {
@@ -12122,8 +12122,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10638"
   },
   {
@@ -12141,8 +12141,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10639"
   },
   {
@@ -12160,8 +12160,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10640"
   },
   {
@@ -12179,8 +12179,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10641"
   },
   {
@@ -12198,8 +12198,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10642"
   },
   {
@@ -12217,8 +12217,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10643"
   },
   {
@@ -12236,8 +12236,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10644"
   },
   {
@@ -12255,8 +12255,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10645"
   },
   {
@@ -12274,8 +12274,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10646"
   },
   {
@@ -12293,8 +12293,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10647"
   },
   {
@@ -12312,8 +12312,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10648"
   },
   {
@@ -12331,8 +12331,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10649"
   },
   {
@@ -12350,8 +12350,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10650"
   },
   {
@@ -12369,8 +12369,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10651"
   },
   {
@@ -12388,8 +12388,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10652"
   },
   {
@@ -12407,8 +12407,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10653"
   },
   {
@@ -12426,8 +12426,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10654"
   },
   {
@@ -12445,8 +12445,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10655"
   },
   {
@@ -12464,8 +12464,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10656"
   },
   {
@@ -12483,8 +12483,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10657"
   },
   {
@@ -12502,8 +12502,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10658"
   },
   {
@@ -12521,8 +12521,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10659"
   },
   {
@@ -12540,8 +12540,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-MUM-10660"
   },
   {
@@ -12559,8 +12559,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10661"
   },
   {
@@ -12578,8 +12578,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10662"
   },
   {
@@ -12597,8 +12597,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10663"
   },
   {
@@ -12616,8 +12616,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10664"
   },
   {
@@ -12635,8 +12635,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10665"
   },
   {
@@ -12654,8 +12654,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10666"
   },
   {
@@ -12673,8 +12673,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10667"
   },
   {
@@ -12692,8 +12692,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10668"
   },
   {
@@ -12711,8 +12711,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10669"
   },
   {
@@ -12730,8 +12730,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10670"
   },
   {
@@ -12749,8 +12749,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10671"
   },
   {
@@ -12768,8 +12768,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10672"
   },
   {
@@ -12787,8 +12787,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10673"
   },
   {
@@ -12806,8 +12806,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10674"
   },
   {
@@ -12825,8 +12825,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10675"
   },
   {
@@ -12844,8 +12844,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10676"
   },
   {
@@ -12863,8 +12863,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10677"
   },
   {
@@ -12882,8 +12882,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10678"
   },
   {
@@ -12901,8 +12901,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10679"
   },
   {
@@ -12920,8 +12920,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10680"
   },
   {
@@ -12939,8 +12939,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10681"
   },
   {
@@ -12958,8 +12958,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10682"
   },
   {
@@ -12977,8 +12977,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10683"
   },
   {
@@ -12996,8 +12996,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10684"
   },
   {
@@ -13015,8 +13015,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10685"
   },
   {
@@ -13034,8 +13034,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10686"
   },
   {
@@ -13053,8 +13053,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10687"
   },
   {
@@ -13072,8 +13072,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10688"
   },
   {
@@ -13091,8 +13091,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10689"
   },
   {
@@ -13110,8 +13110,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10690"
   },
   {
@@ -13129,8 +13129,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10691"
   },
   {
@@ -13148,8 +13148,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10692"
   },
   {
@@ -13167,8 +13167,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10693"
   },
   {
@@ -13186,8 +13186,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10694"
   },
   {
@@ -13205,8 +13205,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10695"
   },
   {
@@ -13224,8 +13224,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10696"
   },
   {
@@ -13243,8 +13243,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10697"
   },
   {
@@ -13262,8 +13262,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10698"
   },
   {
@@ -13281,8 +13281,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10699"
   },
   {
@@ -13300,8 +13300,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10700"
   },
   {
@@ -13319,8 +13319,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10701"
   },
   {
@@ -13338,8 +13338,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10702"
   },
   {
@@ -13357,8 +13357,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10703"
   },
   {
@@ -13376,8 +13376,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10704"
   },
   {
@@ -13395,8 +13395,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10705"
   },
   {
@@ -13414,8 +13414,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10706"
   },
   {
@@ -13433,8 +13433,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10707"
   },
   {
@@ -13452,8 +13452,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10708"
   },
   {
@@ -13471,8 +13471,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10709"
   },
   {
@@ -13490,8 +13490,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10710"
   },
   {
@@ -13509,8 +13509,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10711"
   },
   {
@@ -13528,8 +13528,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10712"
   },
   {
@@ -13547,8 +13547,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10713"
   },
   {
@@ -13566,8 +13566,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10714"
   },
   {
@@ -13585,8 +13585,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10715"
   },
   {
@@ -13604,8 +13604,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10716"
   },
   {
@@ -13623,8 +13623,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10717"
   },
   {
@@ -13642,8 +13642,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10718"
   },
   {
@@ -13661,8 +13661,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10719"
   },
   {
@@ -13680,8 +13680,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-PUN-10720"
   },
   {
@@ -13699,8 +13699,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10721"
   },
   {
@@ -13718,8 +13718,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10722"
   },
   {
@@ -13737,8 +13737,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10723"
   },
   {
@@ -13756,8 +13756,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10724"
   },
   {
@@ -13775,8 +13775,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10725"
   },
   {
@@ -13794,8 +13794,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10726"
   },
   {
@@ -13813,8 +13813,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10727"
   },
   {
@@ -13832,8 +13832,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10728"
   },
   {
@@ -13851,8 +13851,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10729"
   },
   {
@@ -13870,8 +13870,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10730"
   },
   {
@@ -13889,8 +13889,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10731"
   },
   {
@@ -13908,8 +13908,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10732"
   },
   {
@@ -13927,8 +13927,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10733"
   },
   {
@@ -13946,8 +13946,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10734"
   },
   {
@@ -13965,8 +13965,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10735"
   },
   {
@@ -13984,8 +13984,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10736"
   },
   {
@@ -14003,8 +14003,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10737"
   },
   {
@@ -14022,8 +14022,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10738"
   },
   {
@@ -14041,8 +14041,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10739"
   },
   {
@@ -14060,8 +14060,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10740"
   },
   {
@@ -14079,8 +14079,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10741"
   },
   {
@@ -14098,8 +14098,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10742"
   },
   {
@@ -14117,8 +14117,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10743"
   },
   {
@@ -14136,8 +14136,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10744"
   },
   {
@@ -14155,8 +14155,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10745"
   },
   {
@@ -14174,8 +14174,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10746"
   },
   {
@@ -14193,8 +14193,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10747"
   },
   {
@@ -14212,8 +14212,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10748"
   },
   {
@@ -14231,8 +14231,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10749"
   },
   {
@@ -14250,8 +14250,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10750"
   },
   {
@@ -14269,8 +14269,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10751"
   },
   {
@@ -14288,8 +14288,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10752"
   },
   {
@@ -14307,8 +14307,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10753"
   },
   {
@@ -14326,8 +14326,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10754"
   },
   {
@@ -14345,8 +14345,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10755"
   },
   {
@@ -14364,8 +14364,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10756"
   },
   {
@@ -14383,8 +14383,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10757"
   },
   {
@@ -14402,8 +14402,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10758"
   },
   {
@@ -14421,8 +14421,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10759"
   },
   {
@@ -14440,8 +14440,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10760"
   },
   {
@@ -14459,8 +14459,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10761"
   },
   {
@@ -14478,8 +14478,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10762"
   },
   {
@@ -14497,8 +14497,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10763"
   },
   {
@@ -14516,8 +14516,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10764"
   },
   {
@@ -14535,8 +14535,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10765"
   },
   {
@@ -14554,8 +14554,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10766"
   },
   {
@@ -14573,8 +14573,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10767"
   },
   {
@@ -14592,8 +14592,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10768"
   },
   {
@@ -14611,8 +14611,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10769"
   },
   {
@@ -14630,8 +14630,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10770"
   },
   {
@@ -14649,8 +14649,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10771"
   },
   {
@@ -14668,8 +14668,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10772"
   },
   {
@@ -14687,8 +14687,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10773"
   },
   {
@@ -14706,8 +14706,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10774"
   },
   {
@@ -14725,8 +14725,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10775"
   },
   {
@@ -14744,8 +14744,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10776"
   },
   {
@@ -14763,8 +14763,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10777"
   },
   {
@@ -14782,8 +14782,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10778"
   },
   {
@@ -14801,8 +14801,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10779"
   },
   {
@@ -14820,8 +14820,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-THA-10780"
   },
   {
@@ -14839,8 +14839,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10781"
   },
   {
@@ -14858,8 +14858,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10782"
   },
   {
@@ -14877,8 +14877,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10783"
   },
   {
@@ -14896,8 +14896,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10784"
   },
   {
@@ -14915,8 +14915,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10785"
   },
   {
@@ -14934,8 +14934,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10786"
   },
   {
@@ -14953,8 +14953,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10787"
   },
   {
@@ -14972,8 +14972,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10788"
   },
   {
@@ -14991,8 +14991,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10789"
   },
   {
@@ -15010,8 +15010,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10790"
   },
   {
@@ -15029,8 +15029,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10791"
   },
   {
@@ -15048,8 +15048,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10792"
   },
   {
@@ -15067,8 +15067,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10793"
   },
   {
@@ -15086,8 +15086,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10794"
   },
   {
@@ -15105,8 +15105,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10795"
   },
   {
@@ -15124,8 +15124,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10796"
   },
   {
@@ -15143,8 +15143,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10797"
   },
   {
@@ -15162,8 +15162,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10798"
   },
   {
@@ -15181,8 +15181,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10799"
   },
   {
@@ -15200,8 +15200,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10800"
   },
   {
@@ -15219,8 +15219,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10801"
   },
   {
@@ -15238,8 +15238,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10802"
   },
   {
@@ -15257,8 +15257,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10803"
   },
   {
@@ -15276,8 +15276,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10804"
   },
   {
@@ -15295,8 +15295,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10805"
   },
   {
@@ -15314,8 +15314,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10806"
   },
   {
@@ -15333,8 +15333,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10807"
   },
   {
@@ -15352,8 +15352,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10808"
   },
   {
@@ -15371,8 +15371,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10809"
   },
   {
@@ -15390,8 +15390,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10810"
   },
   {
@@ -15409,8 +15409,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10811"
   },
   {
@@ -15428,8 +15428,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10812"
   },
   {
@@ -15447,8 +15447,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10813"
   },
   {
@@ -15466,8 +15466,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10814"
   },
   {
@@ -15485,8 +15485,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10815"
   },
   {
@@ -15504,8 +15504,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10816"
   },
   {
@@ -15523,8 +15523,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10817"
   },
   {
@@ -15542,8 +15542,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10818"
   },
   {
@@ -15561,8 +15561,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10819"
   },
   {
@@ -15580,8 +15580,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10820"
   },
   {
@@ -15599,8 +15599,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10821"
   },
   {
@@ -15618,8 +15618,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10822"
   },
   {
@@ -15637,8 +15637,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10823"
   },
   {
@@ -15656,8 +15656,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10824"
   },
   {
@@ -15675,8 +15675,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10825"
   },
   {
@@ -15694,8 +15694,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10826"
   },
   {
@@ -15713,8 +15713,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10827"
   },
   {
@@ -15732,8 +15732,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10828"
   },
   {
@@ -15751,8 +15751,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10829"
   },
   {
@@ -15770,8 +15770,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10830"
   },
   {
@@ -15789,8 +15789,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10831"
   },
   {
@@ -15808,8 +15808,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10832"
   },
   {
@@ -15827,8 +15827,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10833"
   },
   {
@@ -15846,8 +15846,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10834"
   },
   {
@@ -15865,8 +15865,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10835"
   },
   {
@@ -15884,8 +15884,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10836"
   },
   {
@@ -15903,8 +15903,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10837"
   },
   {
@@ -15922,8 +15922,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10838"
   },
   {
@@ -15941,8 +15941,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10839"
   },
   {
@@ -15960,8 +15960,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAG-10840"
   },
   {
@@ -15979,8 +15979,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10841"
   },
   {
@@ -15998,8 +15998,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10842"
   },
   {
@@ -16017,8 +16017,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10843"
   },
   {
@@ -16036,8 +16036,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10844"
   },
   {
@@ -16055,8 +16055,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10845"
   },
   {
@@ -16074,8 +16074,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10846"
   },
   {
@@ -16093,8 +16093,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10847"
   },
   {
@@ -16112,8 +16112,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10848"
   },
   {
@@ -16131,8 +16131,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10849"
   },
   {
@@ -16150,8 +16150,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10850"
   },
   {
@@ -16169,8 +16169,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10851"
   },
   {
@@ -16188,8 +16188,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10852"
   },
   {
@@ -16207,8 +16207,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10853"
   },
   {
@@ -16226,8 +16226,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10854"
   },
   {
@@ -16245,8 +16245,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10855"
   },
   {
@@ -16264,8 +16264,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10856"
   },
   {
@@ -16283,8 +16283,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10857"
   },
   {
@@ -16302,8 +16302,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10858"
   },
   {
@@ -16321,8 +16321,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10859"
   },
   {
@@ -16340,8 +16340,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10860"
   },
   {
@@ -16359,8 +16359,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10861"
   },
   {
@@ -16378,8 +16378,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10862"
   },
   {
@@ -16397,8 +16397,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10863"
   },
   {
@@ -16416,8 +16416,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10864"
   },
   {
@@ -16435,8 +16435,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10865"
   },
   {
@@ -16454,8 +16454,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10866"
   },
   {
@@ -16473,8 +16473,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10867"
   },
   {
@@ -16492,8 +16492,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10868"
   },
   {
@@ -16511,8 +16511,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10869"
   },
   {
@@ -16530,8 +16530,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10870"
   },
   {
@@ -16549,8 +16549,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10871"
   },
   {
@@ -16568,8 +16568,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10872"
   },
   {
@@ -16587,8 +16587,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10873"
   },
   {
@@ -16606,8 +16606,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10874"
   },
   {
@@ -16625,8 +16625,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10875"
   },
   {
@@ -16644,8 +16644,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10876"
   },
   {
@@ -16663,8 +16663,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10877"
   },
   {
@@ -16682,8 +16682,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10878"
   },
   {
@@ -16701,8 +16701,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10879"
   },
   {
@@ -16720,8 +16720,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10880"
   },
   {
@@ -16739,8 +16739,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10881"
   },
   {
@@ -16758,8 +16758,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10882"
   },
   {
@@ -16777,8 +16777,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10883"
   },
   {
@@ -16796,8 +16796,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10884"
   },
   {
@@ -16815,8 +16815,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10885"
   },
   {
@@ -16834,8 +16834,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10886"
   },
   {
@@ -16853,8 +16853,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10887"
   },
   {
@@ -16872,8 +16872,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10888"
   },
   {
@@ -16891,8 +16891,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10889"
   },
   {
@@ -16910,8 +16910,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10890"
   },
   {
@@ -16929,8 +16929,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10891"
   },
   {
@@ -16948,8 +16948,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10892"
   },
   {
@@ -16967,8 +16967,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10893"
   },
   {
@@ -16986,8 +16986,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10894"
   },
   {
@@ -17005,8 +17005,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10895"
   },
   {
@@ -17024,8 +17024,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10896"
   },
   {
@@ -17043,8 +17043,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10897"
   },
   {
@@ -17062,8 +17062,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10898"
   },
   {
@@ -17081,8 +17081,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10899"
   },
   {
@@ -17100,8 +17100,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAS-10900"
   },
   {
@@ -17119,8 +17119,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10901"
   },
   {
@@ -17138,8 +17138,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10902"
   },
   {
@@ -17157,8 +17157,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10903"
   },
   {
@@ -17176,8 +17176,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10904"
   },
   {
@@ -17195,8 +17195,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10905"
   },
   {
@@ -17214,8 +17214,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10906"
   },
   {
@@ -17233,8 +17233,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10907"
   },
   {
@@ -17252,8 +17252,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10908"
   },
   {
@@ -17271,8 +17271,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10909"
   },
   {
@@ -17290,8 +17290,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10910"
   },
   {
@@ -17309,8 +17309,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10911"
   },
   {
@@ -17328,8 +17328,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10912"
   },
   {
@@ -17347,8 +17347,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10913"
   },
   {
@@ -17366,8 +17366,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10914"
   },
   {
@@ -17385,8 +17385,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10915"
   },
   {
@@ -17404,8 +17404,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10916"
   },
   {
@@ -17423,8 +17423,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10917"
   },
   {
@@ -17442,8 +17442,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10918"
   },
   {
@@ -17461,8 +17461,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10919"
   },
   {
@@ -17480,8 +17480,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10920"
   },
   {
@@ -17499,8 +17499,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10921"
   },
   {
@@ -17518,8 +17518,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10922"
   },
   {
@@ -17537,8 +17537,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10923"
   },
   {
@@ -17556,8 +17556,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10924"
   },
   {
@@ -17575,8 +17575,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10925"
   },
   {
@@ -17594,8 +17594,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10926"
   },
   {
@@ -17613,8 +17613,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10927"
   },
   {
@@ -17632,8 +17632,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10928"
   },
   {
@@ -17651,8 +17651,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10929"
   },
   {
@@ -17670,8 +17670,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10930"
   },
   {
@@ -17689,8 +17689,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10931"
   },
   {
@@ -17708,8 +17708,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10932"
   },
   {
@@ -17727,8 +17727,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10933"
   },
   {
@@ -17746,8 +17746,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10934"
   },
   {
@@ -17765,8 +17765,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10935"
   },
   {
@@ -17784,8 +17784,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10936"
   },
   {
@@ -17803,8 +17803,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10937"
   },
   {
@@ -17822,8 +17822,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10938"
   },
   {
@@ -17841,8 +17841,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10939"
   },
   {
@@ -17860,8 +17860,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10940"
   },
   {
@@ -17879,8 +17879,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10941"
   },
   {
@@ -17898,8 +17898,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10942"
   },
   {
@@ -17917,8 +17917,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10943"
   },
   {
@@ -17936,8 +17936,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10944"
   },
   {
@@ -17955,8 +17955,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10945"
   },
   {
@@ -17974,8 +17974,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10946"
   },
   {
@@ -17993,8 +17993,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10947"
   },
   {
@@ -18012,8 +18012,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10948"
   },
   {
@@ -18031,8 +18031,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10949"
   },
   {
@@ -18050,8 +18050,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10950"
   },
   {
@@ -18069,8 +18069,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10951"
   },
   {
@@ -18088,8 +18088,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10952"
   },
   {
@@ -18107,8 +18107,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10953"
   },
   {
@@ -18126,8 +18126,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10954"
   },
   {
@@ -18145,8 +18145,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10955"
   },
   {
@@ -18164,8 +18164,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10956"
   },
   {
@@ -18183,8 +18183,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10957"
   },
   {
@@ -18202,8 +18202,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10958"
   },
   {
@@ -18221,8 +18221,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10959"
   },
   {
@@ -18240,8 +18240,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-NAV-10960"
   },
   {
@@ -18259,8 +18259,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10961"
   },
   {
@@ -18278,8 +18278,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10962"
   },
   {
@@ -18297,8 +18297,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10963"
   },
   {
@@ -18316,8 +18316,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10964"
   },
   {
@@ -18335,8 +18335,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10965"
   },
   {
@@ -18354,8 +18354,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10966"
   },
   {
@@ -18373,8 +18373,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10967"
   },
   {
@@ -18392,8 +18392,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10968"
   },
   {
@@ -18411,8 +18411,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10969"
   },
   {
@@ -18430,8 +18430,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10970"
   },
   {
@@ -18449,8 +18449,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10971"
   },
   {
@@ -18468,8 +18468,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10972"
   },
   {
@@ -18487,8 +18487,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10973"
   },
   {
@@ -18506,8 +18506,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10974"
   },
   {
@@ -18525,8 +18525,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10975"
   },
   {
@@ -18544,8 +18544,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10976"
   },
   {
@@ -18563,8 +18563,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10977"
   },
   {
@@ -18582,8 +18582,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10978"
   },
   {
@@ -18601,8 +18601,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10979"
   },
   {
@@ -18620,8 +18620,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10980"
   },
   {
@@ -18639,8 +18639,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10981"
   },
   {
@@ -18658,8 +18658,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10982"
   },
   {
@@ -18677,8 +18677,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10983"
   },
   {
@@ -18696,8 +18696,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10984"
   },
   {
@@ -18715,8 +18715,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10985"
   },
   {
@@ -18734,8 +18734,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10986"
   },
   {
@@ -18753,8 +18753,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10987"
   },
   {
@@ -18772,8 +18772,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10988"
   },
   {
@@ -18791,8 +18791,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-10-15",
     approvedCompletionDate: "2028-10-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10989"
   },
   {
@@ -18810,8 +18810,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-11-15",
     approvedCompletionDate: "2028-11-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10990"
   },
   {
@@ -18829,8 +18829,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-12-15",
     approvedCompletionDate: "2028-12-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10991"
   },
   {
@@ -18848,8 +18848,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-01-15",
     approvedCompletionDate: "2028-01-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10992"
   },
   {
@@ -18867,8 +18867,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-02-15",
     approvedCompletionDate: "2028-02-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10993"
   },
   {
@@ -18886,8 +18886,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-03-15",
     approvedCompletionDate: "2028-03-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10994"
   },
   {
@@ -18905,8 +18905,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-04-15",
     approvedCompletionDate: "2028-04-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10995"
   },
   {
@@ -18924,8 +18924,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-05-15",
     approvedCompletionDate: "2028-05-30",
     complianceStatus: "Under Scrutiny",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10996"
   },
   {
@@ -18943,8 +18943,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-06-15",
     approvedCompletionDate: "2028-06-30",
     complianceStatus: "Completed & Verified",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10997"
   },
   {
@@ -18962,8 +18962,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-07-15",
     approvedCompletionDate: "2028-07-30",
     complianceStatus: "Extension Granted",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10998"
   },
   {
@@ -18981,8 +18981,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-08-15",
     approvedCompletionDate: "2028-08-30",
     complianceStatus: "Compliance Audited",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-10999"
   },
   {
@@ -19000,8 +19000,8 @@ const RERA_PROJECT_REGISTRATIONS = [
     projectLaunchDate: "2024-09-15",
     approvedCompletionDate: "2028-09-30",
     complianceStatus: "Approved & Active",
-    encumbranceCleared: True,
-    bankAccountEscrowVerified: True,
+    encumbranceCleared: true,
+    bankAccountEscrowVerified: true,
     layoutApprovalNumber: "MUNI-APP-BEN-11000"
   },
 ];
