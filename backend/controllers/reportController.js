@@ -4,36 +4,18 @@ const Property = require('../models/Property');
 const Payment = require('../models/Payment');
 const User = require('../models/User');
 const SiteVisit = require('../models/SiteVisit');
-
-const getDateRange = (filter, customFrom, customTo) => {
-  const now = new Date();
-  let from = new Date(0); // Epoch
-  let to = new Date();
-
-  if (filter === 'Today') {
-    from = new Date(now.setHours(0, 0, 0, 0));
-  } else if (filter === 'Week') {
-    from = new Date(now.setDate(now.getDate() - 7));
-  } else if (filter === 'Month') {
-    from = new Date(now.setMonth(now.getMonth() - 1));
-  } else if (filter === 'Quarter') {
-    from = new Date(now.setMonth(now.getMonth() - 3));
-  } else if (filter === 'Year') {
-    from = new Date(now.setFullYear(now.getFullYear() - 1));
-  } else if (filter === 'Custom' && customFrom && customTo) {
-    from = new Date(customFrom);
-    to = new Date(customTo);
-  }
-
-  return { from, to };
-};
+const { getReportDateRange } = require('../utils/dateRange');
 
 // @desc    Get Sales Report
 // @route   GET /api/reports/sales
 exports.getSalesReport = async (req, res, next) => {
   try {
     const { dateFilter = 'Month', from, to } = req.query;
-    const { from: startDate, to: endDate } = getDateRange(dateFilter, from, to);
+    const range = getReportDateRange(dateFilter, from, to);
+    if (range.error) {
+      return res.status(400).json({ success: false, message: range.error });
+    }
+    const { from: startDate, to: endDate } = range;
 
     const deals = await Deal.find({ createdAt: { $gte: startDate, $lte: endDate } })
       .populate('customer', 'name')
@@ -67,7 +49,11 @@ exports.getSalesReport = async (req, res, next) => {
 exports.getLeadReport = async (req, res, next) => {
   try {
     const { dateFilter = 'Month', from, to } = req.query;
-    const { from: startDate, to: endDate } = getDateRange(dateFilter, from, to);
+    const range = getReportDateRange(dateFilter, from, to);
+    if (range.error) {
+      return res.status(400).json({ success: false, message: range.error });
+    }
+    const { from: startDate, to: endDate } = range;
 
     const leads = await Lead.find({ createdAt: { $gte: startDate, $lte: endDate } })
       .populate('assignedAgent', 'name');
@@ -167,7 +153,11 @@ exports.getPropertyReport = async (req, res, next) => {
 exports.getFinanceReport = async (req, res, next) => {
   try {
     const { dateFilter = 'Month', from, to } = req.query;
-    const { from: startDate, to: endDate } = getDateRange(dateFilter, from, to);
+    const range = getReportDateRange(dateFilter, from, to);
+    if (range.error) {
+      return res.status(400).json({ success: false, message: range.error });
+    }
+    const { from: startDate, to: endDate } = range;
 
     const payments = await Payment.find({ date: { $gte: startDate, $lte: endDate } })
       .populate('customer', 'name')
