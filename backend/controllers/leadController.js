@@ -2,6 +2,7 @@ const Lead = require('../models/Lead');
 const Customer = require('../models/Customer');
 const Notification = require('../models/Notification');
 const User = require('../models/User');
+const { canAccessAgentScopedRecord } = require('../middleware/ownership');
 
 // @desc    Get all leads with filtering, search, pagination, & role scoping
 // @route   GET /api/leads
@@ -104,6 +105,10 @@ exports.getLeadById = async (req, res, next) => {
       return res.status(404).json({ success: false, message: 'Lead not found' });
     }
 
+    if (!canAccessAgentScopedRecord(req.user, lead.assignedAgent)) {
+      return res.status(403).json({ success: false, message: 'Not authorized to access this lead' });
+    }
+
     res.status(200).json({ success: true, data: lead });
   } catch (error) {
     next(error);
@@ -160,6 +165,10 @@ exports.updateLead = async (req, res, next) => {
     const lead = await Lead.findById(req.params.id);
     if (!lead) {
       return res.status(404).json({ success: false, message: 'Lead not found' });
+    }
+
+    if (!canAccessAgentScopedRecord(req.user, lead.assignedAgent)) {
+      return res.status(403).json({ success: false, message: 'Not authorized to modify this lead' });
     }
 
     const oldStatus = lead.status;
@@ -220,6 +229,10 @@ exports.deleteLead = async (req, res, next) => {
       return res.status(404).json({ success: false, message: 'Lead not found' });
     }
 
+    if (!canAccessAgentScopedRecord(req.user, lead.assignedAgent)) {
+      return res.status(403).json({ success: false, message: 'Not authorized to modify this lead' });
+    }
+
     await Lead.findByIdAndDelete(req.params.id);
     res.status(200).json({ success: true, message: 'Lead deleted successfully' });
   } catch (error) {
@@ -236,6 +249,10 @@ exports.addNote = async (req, res, next) => {
     const lead = await Lead.findById(req.params.id);
     if (!lead) {
       return res.status(404).json({ success: false, message: 'Lead not found' });
+    }
+
+    if (!canAccessAgentScopedRecord(req.user, lead.assignedAgent)) {
+      return res.status(403).json({ success: false, message: 'Not authorized to modify this lead' });
     }
 
     lead.notes.push({
@@ -267,6 +284,10 @@ exports.convertToCustomer = async (req, res, next) => {
     const lead = await Lead.findById(req.params.id);
     if (!lead) {
       return res.status(404).json({ success: false, message: 'Lead not found' });
+    }
+
+    if (!canAccessAgentScopedRecord(req.user, lead.assignedAgent)) {
+      return res.status(403).json({ success: false, message: 'Not authorized to modify this lead' });
     }
 
     if (lead.status === 'Converted' && lead.convertedCustomer) {
