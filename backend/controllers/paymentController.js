@@ -2,6 +2,15 @@ const Payment = require('../models/Payment');
 const Deal = require('../models/Deal');
 const Customer = require('../models/Customer');
 const Notification = require('../models/Notification');
+const {
+  PAYMENT_METHODS,
+  PAYMENT_STATUSES,
+  validateAmount,
+  calculatePaidTotal,
+  filterAllowedKeys,
+} = require('../utils/dealPaymentGuards');
+
+const PAYMENT_UPDATABLE_FIELDS = ['amount', 'paymentMethod', 'status', 'notes', 'date'];
 
 // @desc    Get all payments
 // @route   GET /api/payments
@@ -63,6 +72,30 @@ exports.createPayment = async (req, res, next) => {
   try {
     const { customer, property, deal, amount, paymentMethod, status, notes } = req.body;
 
+    if (!customer || !deal) {
+      return res.status(400).json({ success: false, message: 'Customer and deal are required' });
+    }
+
+    const amountCheck = validateAmount(amount, { allowZero: false, label: 'Payment amount' });
+    if (!amountCheck.valid) {
+      return res.status(400).json({ success: false, message: amountCheck.message });
+    }
+
+    const resolvedMethod = paymentMethod || 'Bank Transfer';
+    if (!PAYMENT_METHODS.includes(resolvedMethod)) {
+      return res.status(400).json({ success: false, message: `Invalid paymentMethod: ${resolvedMethod}` });
+    }
+
+    const resolvedStatus = status || 'Paid';
+    if (!PAYMENT_STATUSES.includes(resolvedStatus)) {
+      return res.status(400).json({ success: false, message: `Invalid payment status: ${resolvedStatus}` });
+    }
+
+    const dealRecord = await Deal.findById(deal);
+    if (!dealRecord) {
+      return res.status(404).json({ success: false, message: 'Associated deal not found' });
+    }
+
     const randomSuffix = Math.floor(100000 + Math.random() * 900000);
     const transactionId = req.body.transactionId || `TXN-${Date.now()}-${randomSuffix}`;
     const receiptNumber = req.body.receiptNumber || `RCP-${Date.now().toString().slice(-6)}-${randomSuffix.toString().slice(-3)}`;
@@ -71,9 +104,9 @@ exports.createPayment = async (req, res, next) => {
       customer,
       property,
       deal,
-      amount: Number(amount),
-      paymentMethod: paymentMethod || 'Bank Transfer',
-      status: status || 'Paid',
+      amount: amountCheck.value,
+      paymentMethod: resolvedMethod,
+      status: resolvedStatus,
       transactionId,
       receiptNumber,
       notes: notes || '',
@@ -82,23 +115,20 @@ exports.createPayment = async (req, res, next) => {
     });
 
     // If payment is Paid, update Deal paidAmount
-    if (deal && (status === 'Paid' || !status)) {
-      const dealRecord = await Deal.findById(deal);
-      if (dealRecord) {
-        dealRecord.paidAmount = (dealRecord.paidAmount || 0) + Number(amount);
-        dealRecord.timeline.push({
-          stage: dealRecord.stage,
-          date: new Date(),
-          notes: `Payment of ₹${(amount).toLocaleString('en-IN')} received via ${paymentMethod || 'Bank Transfer'} (Receipt #${receiptNumber})`,
-          by: req.user.name,
-        });
+    if (resolvedStatus === 'Paid') {
+      dealRecord.paidAmount = (dealRecord.paidAmount || 0) + amountCheck.value;
+      dealRecord.timeline.push({
+        stage: dealRecord.stage,
+        date: new Date(),
+        notes: `Payment of ₹${amountCheck.value.toLocaleString('en-IN')} received via ${resolvedMethod} (Receipt #${receiptNumber})`,
+        by: req.user.name,
+      });
 
-        // If fully paid and still in agreement, advance to Payment/Closed Won
-        if (dealRecord.paidAmount >= dealRecord.value && dealRecord.stage === 'Agreement') {
-          dealRecord.stage = 'Payment';
-        }
-        await dealRecord.save();
+      // If fully paid and still in agreement, advance to Payment
+      if (dealRecord.paidAmount >= dealRecord.value && dealRecord.stage === 'Agreement') {
+        dealRecord.stage = 'Payment';
       }
+      await dealRecord.save();
     }
 
     const populated = await Payment.findById(payment._id)
@@ -122,16 +152,33 @@ exports.updatePayment = async (req, res, next) => {
       return res.status(404).json({ success: false, message: 'Payment not found' });
     }
 
+    const updates = filterAllowedKeys(req.body, PAYMENT_UPDATABLE_FIELDS);
+    if (updates.amount !== undefined) {
+      const amountCheck = validateAmount(updates.amount, { allowZero: false, label: 'Payment amount' });
+      if (!amountCheck.valid) {
+        return res.status(400).json({ success: false, message: amountCheck.message });
+      }
+      updates.amount = amountCheck.value;
+    }
+
+    if (updates.paymentMethod !== undefined && !PAYMENT_METHODS.includes(updates.paymentMethod)) {
+      return res.status(400).json({ success: false, message: `Invalid paymentMethod: ${updates.paymentMethod}` });
+    }
+
+    if (updates.status !== undefined && !PAYMENT_STATUSES.includes(updates.status)) {
+      return res.status(400).json({ success: false, message: `Invalid payment status: ${updates.status}` });
+    }
+
     const oldStatus = payment.status;
     const oldAmount = payment.amount;
 
-    Object.assign(payment, req.body);
+    Object.assign(payment, updates);
     await payment.save();
 
     // Recalculate deal paidAmount if status or amount changed
     if (payment.deal && (oldStatus !== payment.status || oldAmount !== payment.amount)) {
       const allPaidPayments = await Payment.find({ deal: payment.deal, status: 'Paid' });
-      const totalPaid = allPaidPayments.reduce((sum, p) => sum + p.amount, 0);
+      const totalPaid = calculatePaidTotal(allPaidPayments);
       await Deal.findByIdAndUpdate(payment.deal, { paidAmount: totalPaid });
     }
 
@@ -162,7 +209,7 @@ exports.deletePayment = async (req, res, next) => {
     // Recalculate deal
     if (dealId) {
       const allPaid = await Payment.find({ deal: dealId, status: 'Paid' });
-      const total = allPaid.reduce((sum, p) => sum + p.amount, 0);
+      const total = calculatePaidTotal(allPaid);
       await Deal.findByIdAndUpdate(dealId, { paidAmount: total });
     }
 
