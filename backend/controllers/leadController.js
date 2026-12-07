@@ -2,6 +2,7 @@ const Lead = require('../models/Lead');
 const Customer = require('../models/Customer');
 const Notification = require('../models/Notification');
 const User = require('../models/User');
+const { escapeRegex, parsePagination } = require('../utils/queryHelpers');
 
 // @desc    Get all leads with filtering, search, pagination, & role scoping
 // @route   GET /api/leads
@@ -54,10 +55,11 @@ exports.getLeads = async (req, res, next) => {
       if (maxBudget) query.budget.$lte = Number(maxBudget);
     }
 
-    if (search) {
+    if (search && String(search).trim()) {
+      const safeSearch = escapeRegex(String(search).trim());
       query.$or = [
-        { name: { $regex: search, $options: 'i' } },
-        { email: { $regex: search, $options: 'i' } },
+        { name: { $regex: safeSearch, $options: 'i' } },
+        { email: { $regex: safeSearch, $options: 'i' } },
         { phone: { $regex: search, $options: 'i' } },
         { preferredLocation: { $regex: search, $options: 'i' } },
         { requirement: { $regex: search, $options: 'i' } },
