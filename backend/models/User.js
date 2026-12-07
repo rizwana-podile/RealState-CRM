@@ -1,6 +1,7 @@
 const mongoose = require('mongoose');
 const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
+const crypto = require('crypto');
 
 const userSchema = new mongoose.Schema(
   {
@@ -52,9 +53,21 @@ const userSchema = new mongoose.Schema(
       visitsConducted: { type: Number, default: 0 },
       conversionRate: { type: Number, default: 0 },
     },
+    resetPasswordToken: {
+      type: String,
+      select: false,
+    },
+    resetPasswordExpires: {
+      type: Date,
+      select: false,
+    },
   },
   { timestamps: true }
 );
+
+function hashResetToken(rawToken) {
+  return crypto.createHash('sha256').update(String(rawToken)).digest('hex');
+}
 
 // Hash password before saving
 userSchema.pre('save', async function (next) {
@@ -77,5 +90,15 @@ userSchema.methods.generateAuthToken = function () {
     { expiresIn: process.env.JWT_EXPIRES_IN || '7d' }
   );
 };
+
+// Generate and store a SHA-256 hashed password reset token valid for 15 minutes
+userSchema.methods.createPasswordResetToken = function (ttlMs = 15 * 60 * 1000) {
+  const rawToken = crypto.randomBytes(32).toString('hex');
+  this.resetPasswordToken = hashResetToken(rawToken);
+  this.resetPasswordExpires = new Date(Date.now() + ttlMs);
+  return rawToken;
+};
+
+userSchema.statics.hashResetToken = hashResetToken;
 
 module.exports = mongoose.model('User', userSchema);
