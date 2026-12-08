@@ -10,6 +10,34 @@ const User = require('../models/User');
 const Document = require('../models/Document');
 const Campaign = require('../models/Campaign');
 
+function computeMonthlyRevenueSeries(closedWonDeals = [], now = new Date()) {
+  const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const buckets = [];
+  const bucketMap = new Map();
+
+  for (let offset = 5; offset >= 0; offset -= 1) {
+    const dt = new Date(now.getFullYear(), now.getMonth() - offset, 1);
+    const key = `${dt.getFullYear()}-${dt.getMonth()}`;
+    const entry = { month: monthNames[dt.getMonth()], year: dt.getFullYear(), revenue: 0 };
+    buckets.push(entry);
+    bucketMap.set(key, entry);
+  }
+
+  for (const deal of closedWonDeals) {
+    if (!deal) continue;
+    const refDate = new Date(deal.actualCloseDate || deal.updatedAt || deal.createdAt || now);
+    if (Number.isNaN(refDate.getTime())) continue;
+    const key = `${refDate.getFullYear()}-${refDate.getMonth()}`;
+    const bucket = bucketMap.get(key);
+    if (bucket) {
+      const val = Number(deal.value);
+      bucket.revenue += Number.isFinite(val) ? val : 0;
+    }
+  }
+
+  return buckets;
+}
+
 // 1. ADMIN DASHBOARD
 exports.getAdminDashboard = async (req, res, next) => {
   try {
@@ -50,15 +78,9 @@ exports.getAdminDashboard = async (req, res, next) => {
     const totalCollected = paidPayments.reduce((sum, p) => sum + (p.amount || 0), 0);
     const totalPending = pendingPaymentsList.reduce((sum, p) => sum + (p.amount || 0), 0);
 
-    // Monthly revenue mock/computed breakdown
-    const monthlyRevenue = [
-      { month: 'Apr', revenue: 14500000 },
-      { month: 'May', revenue: 18200000 },
-      { month: 'Jun', revenue: 22000000 },
-      { month: 'Jul', revenue: 19800000 },
-      { month: 'Aug', revenue: 27500000 },
-      { month: 'Sep', revenue: totalRevenue > 0 ? totalRevenue : 31000000 },
-    ];
+    // Real monthly revenue aggregation over the trailing 6 months
+    const monthlyRevenue = computeMonthlyRevenueSeries(closedWonDeals);
+    const currentMonthRevenue = monthlyRevenue[monthlyRevenue.length - 1]?.revenue || 0;
 
     // Pipeline stages counts
     const pipelineStages = [
@@ -100,7 +122,7 @@ exports.getAdminDashboard = async (req, res, next) => {
       data: {
         kpis: {
           totalRevenue,
-          monthlyRevenue: 31000000,
+          monthlyRevenue: currentMonthRevenue,
           totalLeads,
           convertedLeads,
           conversionRate: Number(conversionRate),
@@ -504,3 +526,5 @@ exports.getOperationsDashboard = async (req, res, next) => {
     next(error);
   }
 };
+
+exports._helpers = { computeMonthlyRevenueSeries };
