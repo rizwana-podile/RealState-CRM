@@ -9,6 +9,7 @@
     "dev:backend": "cd backend && node server.js",
     "dev:frontend": "cd frontend && npm run dev",
     "build": "cd frontend && npm run build",
-    "test": "node tests/run-tests.js"
+    "test": "node tests/run-tests.js",
+    "test:unit": "node --test tests/unit/*.test.js"
   }
 }
