@@ -33,20 +33,26 @@ exports.getCustomers = async (req, res, next) => {
       query.status = status;
     }
 
-    if (search) {
+    if (typeof search === 'string' && search.trim()) {
+      const safe = search.trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
       query.$or = [
-        { name: { $regex: search, $options: 'i' } },
-        { email: { $regex: search, $options: 'i' } },
-        { phone: { $regex: search, $options: 'i' } },
-        { address: { $regex: search, $options: 'i' } },
-        { occupation: { $regex: search, $options: 'i' } },
+        { name: { $regex: safe, $options: 'i' } },
+        { email: { $regex: safe, $options: 'i' } },
+        { phone: { $regex: safe, $options: 'i' } },
+        { address: { $regex: safe, $options: 'i' } },
+        { occupation: { $regex: safe, $options: 'i' } },
       ];
     }
 
-    const sortOptions = {};
-    sortOptions[sortBy] = sortOrder === 'asc' ? 1 : -1;
+    const ALLOWED_SORT = ['createdAt', 'name', 'status', 'budget'];
+    const safeSortBy = ALLOWED_SORT.includes(sortBy) ? sortBy : 'createdAt';
+    const sortOptions = { [safeSortBy]: sortOrder === 'asc' ? 1 : -1 };
 
-    const skip = (Number(page) - 1) * Number(limit);
+    const parsedPage = Number(page);
+    const parsedLimit = Number(limit);
+    const safePage = Number.isInteger(parsedPage) && parsedPage >= 1 ? parsedPage : 1;
+    const safeLimit = Number.isInteger(parsedLimit) && parsedLimit >= 1 ? Math.min(parsedLimit, 100) : 20;
+    const skip = (safePage - 1) * safeLimit;
     const total = await Customer.countDocuments(query);
 
     const customers = await Customer.find(query)
@@ -54,14 +60,14 @@ exports.getCustomers = async (req, res, next) => {
       .populate('interestedProperties', 'propertyName propertyType price location')
       .sort(sortOptions)
       .skip(skip)
-      .limit(Number(limit));
+      .limit(safeLimit);
 
     res.status(200).json({
       success: true,
       count: customers.length,
       total,
-      totalPages: Math.ceil(total / Number(limit)),
-      currentPage: Number(page),
+      totalPages: Math.ceil(total / safeLimit),
+      currentPage: safePage,
       data: customers,
     });
   } catch (error) {
@@ -150,7 +156,12 @@ exports.updateCustomer = async (req, res, next) => {
       return res.status(404).json({ success: false, message: 'Customer not found' });
     }
 
-    Object.assign(customer, req.body);
+    const allowed = ['name', 'email', 'phone', 'alternatePhone', 'address', 'city', 'occupation', 'budget', 'status', 'source', 'interestedProperties', 'preferences', 'assignedAgent'];
+    for (const key of allowed) {
+      if (Object.prototype.hasOwnProperty.call(req.body || {}, key) && req.body[key] !== undefined) {
+        customer[key] = req.body[key];
+      }
+    }
     await customer.save();
 
     const updated = await Customer.findById(customer._id)
@@ -185,7 +196,10 @@ exports.deleteCustomer = async (req, res, next) => {
 // @access  Private
 exports.addNote = async (req, res, next) => {
   try {
-    const { content } = req.body;
+    const content = typeof req.body?.content === 'string' ? req.body.content.trim() : '';
+    if (!content) {
+      return res.status(400).json({ success: false, message: 'Note content is required' });
+    }
     const customer = await Customer.findById(req.params.id);
     if (!customer) {
       return res.status(404).json({ success: false, message: 'Customer not found' });
