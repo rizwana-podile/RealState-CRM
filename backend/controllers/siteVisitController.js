@@ -23,8 +23,13 @@ exports.getSiteVisits = async (req, res, next) => {
 
     if (date) {
       const d = new Date(date);
-      const start = new Date(d.setHours(0, 0, 0, 0));
-      const end = new Date(d.setHours(23, 59, 59, 999));
+      if (Number.isNaN(d.getTime())) {
+        return res.status(400).json({ success: false, message: 'Invalid date filter' });
+      }
+      const start = new Date(d);
+      start.setHours(0, 0, 0, 0);
+      const end = new Date(d);
+      end.setHours(23, 59, 59, 999);
       query.date = { $gte: start, $lte: end };
     }
 
@@ -119,7 +124,12 @@ exports.updateSiteVisit = async (req, res, next) => {
       return res.status(404).json({ success: false, message: 'Site visit not found' });
     }
 
-    Object.assign(visit, req.body);
+    const allowed = ['date', 'time', 'status', 'feedback', 'notes', 'agent', 'property', 'outcome'];
+    for (const key of allowed) {
+      if (Object.prototype.hasOwnProperty.call(req.body || {}, key) && req.body[key] !== undefined) {
+        visit[key] = req.body[key];
+      }
+    }
     await visit.save();
 
     const updated = await SiteVisit.findById(visit._id)
