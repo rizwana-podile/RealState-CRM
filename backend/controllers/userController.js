@@ -56,19 +56,34 @@ exports.getUserById = async (req, res, next) => {
 
 exports.createUser = async (req, res, next) => {
   try {
-    const { name, email, password, phone, role, location } = req.body;
-    const userExists = await User.findOne({ email });
+    const { name, email, password, phone, role, location } = req.body || {};
+    if (typeof name !== 'string' || !name.trim()) {
+      return res.status(400).json({ success: false, message: 'Name is required' });
+    }
+    if (typeof email !== 'string' || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
+      return res.status(400).json({ success: false, message: 'Valid email is required' });
+    }
+    if (typeof password !== 'string' || password.length < 8) {
+      return res.status(400).json({ success: false, message: 'Password must be at least 8 characters' });
+    }
+    const ALLOWED_ROLES = ['ADMIN', 'MANAGER', 'AGENT'];
+    const safeRole = role ? String(role).toUpperCase() : 'AGENT';
+    if (!ALLOWED_ROLES.includes(safeRole)) {
+      return res.status(400).json({ success: false, message: 'Invalid user role' });
+    }
+    const normalizedEmail = email.trim().toLowerCase();
+    const userExists = await User.findOne({ email: normalizedEmail });
     if (userExists) {
-      return res.status(400).json({ success: false, message: 'User with this email already exists' });
+      return res.status(409).json({ success: false, message: 'User with this email already exists' });
     }
 
     const user = await User.create({
-      name,
-      email,
-      password: password || 'Agent@123',
-      phone: phone || '',
-      role: role || 'AGENT',
-      location: location || 'Hyderabad',
+      name: name.trim(),
+      email: normalizedEmail,
+      password,
+      phone: typeof phone === 'string' ? phone.trim() : '',
+      role: safeRole,
+      location: typeof location === 'string' && location.trim() ? location.trim() : 'Hyderabad',
     });
 
     res.status(201).json({ success: true, data: user });
@@ -84,7 +99,12 @@ exports.updateUser = async (req, res, next) => {
       return res.status(404).json({ success: false, message: 'User not found' });
     }
 
-    Object.assign(user, req.body);
+    const allowed = ['name', 'phone', 'location', 'status', 'avatar'];
+    for (const key of allowed) {
+      if (Object.prototype.hasOwnProperty.call(req.body || {}, key) && req.body[key] !== undefined) {
+        user[key] = req.body[key];
+      }
+    }
     await user.save();
 
     res.status(200).json({ success: true, data: user });
