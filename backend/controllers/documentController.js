@@ -32,7 +32,13 @@ exports.getDocuments = async (req, res, next) => {
 // @access  Private
 exports.createDocument = async (req, res, next) => {
   try {
-    const docData = { ...req.body };
+    const allowed = ['title', 'name', 'type', 'fileUrl', 'fileName', 'customer', 'property', 'deal', 'notes'];
+    const docData = {};
+    for (const key of allowed) {
+      if (Object.prototype.hasOwnProperty.call(req.body || {}, key) && req.body[key] !== undefined) {
+        docData[key] = req.body[key];
+      }
+    }
     docData.uploadedBy = req.user._id;
 
     const doc = await Document.create(docData);
@@ -51,7 +57,11 @@ exports.createDocument = async (req, res, next) => {
 // @access  Private
 exports.updateDocumentStatus = async (req, res, next) => {
   try {
-    const { status } = req.body;
+    const ALLOWED_STATUSES = ['Pending', 'Verified', 'Rejected'];
+    const status = req.body?.status;
+    if (!ALLOWED_STATUSES.includes(status)) {
+      return res.status(400).json({ success: false, message: 'Invalid document status' });
+    }
     const doc = await Document.findById(req.params.id);
     if (!doc) {
       return res.status(404).json({ success: false, message: 'Document not found' });
