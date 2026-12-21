@@ -27,8 +27,13 @@ exports.getFollowUps = async (req, res, next) => {
 
     if (date) {
       const d = new Date(date);
-      const start = new Date(d.setHours(0, 0, 0, 0));
-      const end = new Date(d.setHours(23, 59, 59, 999));
+      if (Number.isNaN(d.getTime())) {
+        return res.status(400).json({ success: false, message: 'Invalid date filter' });
+      }
+      const start = new Date(d);
+      start.setHours(0, 0, 0, 0);
+      const end = new Date(d);
+      end.setHours(23, 59, 59, 999);
       query.date = { $gte: start, $lte: end };
     }
 
@@ -93,7 +98,12 @@ exports.updateFollowUp = async (req, res, next) => {
       return res.status(404).json({ success: false, message: 'Follow-up not found' });
     }
 
-    Object.assign(followUp, req.body);
+    const allowed = ['type', 'date', 'time', 'status', 'notes', 'outcome', 'nextAction', 'agent'];
+    for (const key of allowed) {
+      if (Object.prototype.hasOwnProperty.call(req.body || {}, key) && req.body[key] !== undefined) {
+        followUp[key] = req.body[key];
+      }
+    }
     await followUp.save();
 
     res.status(200).json({ success: true, data: followUp });
