@@ -75,11 +75,18 @@ exports.updateTask = async (req, res, next) => {
       return res.status(404).json({ success: false, message: 'Task not found' });
     }
 
-    if (req.body.status === 'Completed' && task.status !== 'Completed') {
-      task.completedAt = new Date();
+    const allowed = ['title', 'description', 'dueDate', 'priority', 'status', 'assignedUser', 'relatedLead', 'relatedCustomer', 'relatedProperty'];
+    const wasCompleted = task.status === 'Completed';
+    for (const key of allowed) {
+      if (Object.prototype.hasOwnProperty.call(req.body || {}, key) && req.body[key] !== undefined) {
+        task[key] = req.body[key];
+      }
     }
-
-    Object.assign(task, req.body);
+    if (task.status === 'Completed' && !wasCompleted) {
+      task.completedAt = new Date();
+    } else if (task.status !== 'Completed') {
+      task.completedAt = null;
+    }
     await task.save();
 
     const updated = await Task.findById(task._id).populate('assignedUser', 'name email');
