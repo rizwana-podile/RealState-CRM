@@ -8,6 +8,7 @@ const leadSchema = new mongoose.Schema(
       trim: true,
     },
     email: {
+      lowercase: true,
       type: String,
       trim: true,
       lowercase: true,
@@ -27,6 +28,7 @@ const leadSchema = new mongoose.Schema(
       default: 'Website',
     },
     budget: {
+      min: 0,
       type: Number,
       default: 0,
     },
