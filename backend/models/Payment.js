@@ -34,6 +34,7 @@ const paymentSchema = new mongoose.Schema(
       type: String,
       unique: true,
       required: true,
+      trim: true,
     },
     status: {
       type: String,
@@ -48,6 +49,8 @@ const paymentSchema = new mongoose.Schema(
     notes: {
       type: String,
       default: '',
+      trim: true,
+      maxlength: 500,
     },
     recordedBy: {
       type: mongoose.Schema.Types.ObjectId,
