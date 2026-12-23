@@ -13,10 +13,12 @@ const campaignSchema = new mongoose.Schema(
       default: 'Meta Ads',
     },
     budget: {
+      min: 0,
       type: Number,
       default: 0,
     },
     spent: {
+      min: 0,
       type: Number,
       default: 0,
     },
