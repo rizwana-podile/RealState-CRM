@@ -44,10 +44,14 @@ const propertySchema = new mongoose.Schema(
     bedrooms: {
       type: Number,
       default: 2,
+      min: 0,
+      max: 50,
     },
     bathrooms: {
       type: Number,
       default: 2,
+      min: 0,
+      max: 50,
     },
     furnishing: {
       type: String,
