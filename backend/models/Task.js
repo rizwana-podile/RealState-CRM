@@ -4,6 +4,7 @@ const taskSchema = new mongoose.Schema(
   {
     title: {
       type: String,
+      maxlength: 200,
       required: [true, 'Task title is required'],
       trim: true,
     },
