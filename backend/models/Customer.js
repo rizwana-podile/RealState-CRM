@@ -4,6 +4,7 @@ const customerSchema = new mongoose.Schema(
   {
     name: {
       type: String,
+      maxlength: 120,
       required: [true, 'Customer name is required'],
       trim: true,
     },
