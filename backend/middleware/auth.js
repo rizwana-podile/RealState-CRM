@@ -7,7 +7,8 @@ const protect = async (req, res, next) => {
     req.headers.authorization &&
     req.headers.authorization.startsWith('Bearer')
   ) {
-    token = req.headers.authorization.split(' ')[1];
+    const parts = req.headers.authorization.trim().split(/\s+/);
+    if (parts.length === 2 && parts[0].toLowerCase() === 'bearer') token = parts[1];
   }
 
   if (!token) {
